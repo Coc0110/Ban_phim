@@ -17,6 +17,8 @@
     <string name="btn_keyboard_enabled">Aktif</string>
     <string name="btn_open_settings">Pengaturan</string>
     <string name="btn_open_guide">Panduan</string>
+    <string name="btn_language">Bahasa</string>
+    <string name="language_system_default">Default sistem</string>
     <string name="status_on">ON</string>
     <string name="status_off">OFF</string>
 

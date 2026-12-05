@@ -17,6 +17,8 @@
     <string name="btn_keyboard_enabled">Naka-enable</string>
     <string name="btn_open_settings">Mga Setting</string>
     <string name="btn_open_guide">Gabay</string>
+    <string name="btn_language">Wika</string>
+    <string name="language_system_default">Default ng system</string>
     <string name="status_on">ON</string>
     <string name="status_off">OFF</string>
 

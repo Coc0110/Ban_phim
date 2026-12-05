@@ -17,6 +17,8 @@
     <string name="btn_keyboard_enabled">चालू है</string>
     <string name="btn_open_settings">सेटिंग्स</string>
     <string name="btn_open_guide">गाइड</string>
+    <string name="btn_language">भाषा</string>
+    <string name="language_system_default">सिस्टम डिफ़ॉल्ट</string>
     <string name="status_on">ON</string>
     <string name="status_off">OFF</string>
 

@@ -17,6 +17,8 @@
     <string name="btn_keyboard_enabled">Đã bật</string>
     <string name="btn_open_settings">Cài đặt</string>
     <string name="btn_open_guide">Hướng dẫn</string>
+    <string name="btn_language">Ngôn ngữ</string>
+    <string name="language_system_default">Mặc định hệ thống</string>
     <string name="status_on">ON</string>
     <string name="status_off">OFF</string>
 

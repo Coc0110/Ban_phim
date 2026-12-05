@@ -21,6 +21,7 @@ import org.robolectric.Robolectric
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.Shadows
 import org.robolectric.annotation.Config
+import org.robolectric.shadows.ShadowDialog
 
 @RunWith(RobolectricTestRunner::class)
 class MainActivityTest {
@@ -31,6 +32,7 @@ class MainActivityTest {
         assertNotNull(activity.findViewById<Button>(R.id.btnOpenSettings))
         val btnGuide = activity.findViewById<Button>(R.id.btnOpenGuide)
         assertNotNull(btnGuide)
+        assertNotNull(activity.findViewById<Button>(R.id.btnLanguage))
         assertNotNull(activity.findViewById<GridPaperView>(R.id.gridPaperBg))
         val adId = activity.resources.getIdentifier("adBannerSlot", "id", activity.packageName)
         assertEquals(0, adId)
@@ -72,6 +74,15 @@ class MainActivityTest {
         activity.findViewById<Button>(R.id.btnOpenGuide).performClick()
         val nextIntent: Intent = Shadows.shadowOf(activity).nextStartedActivity
         assertEquals(GuideActivity::class.java.name, nextIntent.component?.className)
+    }
+
+    @Test
+    fun `clicking language button opens language picker dialog with all 12 languages`() {
+        val activity = Robolectric.buildActivity(MainActivity::class.java).setup().get()
+        activity.findViewById<Button>(R.id.btnLanguage).performClick()
+        val dialog = ShadowDialog.getLatestDialog() as androidx.appcompat.app.AlertDialog
+        assertTrue(dialog.isShowing)
+        assertEquals(13, dialog.listView.count)
     }
 
     @Test

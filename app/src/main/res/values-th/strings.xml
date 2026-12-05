@@ -17,6 +17,8 @@
     <string name="btn_keyboard_enabled">เปิดแล้ว</string>
     <string name="btn_open_settings">ตั้งค่า</string>
     <string name="btn_open_guide">วิธีใช้</string>
+    <string name="btn_language">ภาษา</string>
+    <string name="language_system_default">ค่าเริ่มต้นของระบบ</string>
     <string name="status_on">ON</string>
     <string name="status_off">OFF</string>
 

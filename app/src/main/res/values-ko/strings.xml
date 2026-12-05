@@ -17,6 +17,8 @@
     <string name="btn_keyboard_enabled">활성화됨</string>
     <string name="btn_open_settings">설정</string>
     <string name="btn_open_guide">사용법</string>
+    <string name="btn_language">언어</string>
+    <string name="language_system_default">시스템 기본값</string>
     <string name="status_on">ON</string>
     <string name="status_off">OFF</string>
 

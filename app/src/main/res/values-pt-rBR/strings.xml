@@ -17,6 +17,8 @@
     <string name="btn_keyboard_enabled">Ativado</string>
     <string name="btn_open_settings">Ajustes</string>
     <string name="btn_open_guide">Guia</string>
+    <string name="btn_language">Idioma</string>
+    <string name="language_system_default">Padrão do sistema</string>
     <string name="status_on">ON</string>
     <string name="status_off">OFF</string>
 

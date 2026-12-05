@@ -17,6 +17,8 @@
     <string name="btn_keyboard_enabled">已启用</string>
     <string name="btn_open_settings">设置</string>
     <string name="btn_open_guide">指南</string>
+    <string name="btn_language">语言</string>
+    <string name="language_system_default">跟随系统</string>
     <string name="status_on">ON</string>
     <string name="status_off">OFF</string>
 

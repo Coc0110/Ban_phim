@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Doodle Keyboard</string>
+    <string name="ime_name">Doodle Keyboard</string>
+    <string name="btn_back_keyboard">Volver al teclado normal</string>
+    <string name="btn_bg_color">Color del lienzo</string>
+    <string name="btn_pen_color">Color del lápiz</string>
+    <string name="btn_brush_size">Tamaño del pincel</string>
+    <string name="btn_undo">Deshacer</string>
+    <string name="btn_redo">Rehacer</string>
+    <string name="btn_clear">Borrar todo</string>
+    <string name="btn_send">Enviar sticker</string>
+    <string name="btn_send_short">ENVIAR</string>
+
+    <string name="setup_title">Doodle Keyboard</string>
+    <string name="btn_enable_keyboard">Activar</string>
+    <string name="btn_keyboard_enabled">Activado</string>
+    <string name="btn_open_settings">Ajustes</string>
+    <string name="btn_open_guide">Guía</string>
+    <string name="status_on">ON</string>
+    <string name="status_off">OFF</string>
+
+    <string name="guide_title">Cómo usar</string>
+    <string name="guide_step1_title">1. Activar el teclado</string>
+    <string name="guide_step1_desc">Abre los ajustes de teclado del sistema y activa Doodle Keyboard.</string>
+    <string name="guide_step1_action">Abrir ajustes del teclado</string>
+    <string name="guide_status_enabled">Activado</string>
+    <string name="guide_status_disabled">Desactivado</string>
+    <string name="guide_step2_title">2. Cambiar a Doodle Keyboard</string>
+    <string name="guide_step2_desc">Mientras chateas, toca el icono de teclado o globo en la esquina inferior para elegir Doodle Keyboard.</string>
+    <string name="guide_step2_action">Probar selector de teclado</string>
+    <string name="guide_step3_title">3. Dibuja y envía stickers</string>
+    <string name="guide_step3_desc">Dibuja libremente, ajusta color, grosor o borrador y pulsa Enviar. Si una app no admite stickers directos, se copiará al portapapeles para pegarlo rápido. Personaliza el trazo, cuadrícula y borde en Ajustes.</string>
+    <string name="guide_step3_action">Abrir Ajustes</string>
+    <string name="guide_privacy_title">100% Sin conexión y Privado</string>
+    <string name="guide_privacy_desc">Doodle Keyboard no pide permiso de Internet, no muestra anuncios y no recopila tus trazos ni escritura.</string>
+
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_pen_style_title">Estilo de lápiz</string>
+    <string name="settings_show_grid">Fondo de cuadrícula</string>
+    <string name="settings_sticker_outline">Contorno</string>
+    <string name="settings_outline_color">Color del contorno</string>
+    <string name="settings_preview_title">Vista previa</string>
+
+    <string name="toast_unsupported_field">Esta app no admite stickers directos. Copiado al portapapeles.</string>
+
+    <string name="settings_test_title">Probar teclado</string>
+    <string name="btn_test_back">Volver</string>
+    <string name="btn_eraser">Borrador</string>
+    <string name="clear_undo_label">Borrado · Deshacer</string>
+</resources>

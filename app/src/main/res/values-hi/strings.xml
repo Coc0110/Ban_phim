@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Doodle Keyboard</string>
+    <string name="ime_name">Doodle Keyboard</string>
+    <string name="btn_back_keyboard">सामान्य कीबोर्ड पर लौटें</string>
+    <string name="btn_bg_color">कैनवास रंग</string>
+    <string name="btn_pen_color">पेन का रंग</string>
+    <string name="btn_brush_size">ब्रश का आकार</string>
+    <string name="btn_undo">पूर्ववत करें</string>
+    <string name="btn_redo">फिर से करें</string>
+    <string name="btn_clear">सब साफ़ करें</string>
+    <string name="btn_send">स्टिकर भेजें</string>
+    <string name="btn_send_short">भेजें</string>
+
+    <string name="setup_title">Doodle Keyboard</string>
+    <string name="btn_enable_keyboard">चालू करें</string>
+    <string name="btn_keyboard_enabled">चालू है</string>
+    <string name="btn_open_settings">सेटिंग्स</string>
+    <string name="btn_open_guide">गाइड</string>
+    <string name="status_on">ON</string>
+    <string name="status_off">OFF</string>
+
+    <string name="guide_title">उपयोग गाइड</string>
+    <string name="guide_step1_title">1. कीबोर्ड चालू करें</string>
+    <string name="guide_step1_desc">सिस्टम कीबोर्ड सेटिंग्स खोलें और Doodle Keyboard चालू करें।</string>
+    <string name="guide_step1_action">कीबोर्ड सेटिंग्स खोलें</string>
+    <string name="guide_status_enabled">चालू है</string>
+    <string name="guide_status_disabled">चालू नहीं</string>
+    <string name="guide_step2_title">2. Doodle Keyboard चुनें</string>
+    <string name="guide_step2_desc">चैट करते समय नीचे कोने में कीबोर्ड या ग्लोब आइकन पर टैप करके Doodle Keyboard चुनें।</string>
+    <string name="guide_step2_action">कीबोर्ड चयन आज़माएं</string>
+    <string name="guide_step3_title">3. ड्रॉ करें और स्टिकर भेजें</string>
+    <string name="guide_step3_desc">आसानी से ड्रॉ करें, रंग/मोटाई या इरेज़र चुनें और भेजें दबाएं। यदि कोई ऐप सीधे स्टिकर सपोर्ट नहीं करता, तो यह क्लिपबोर्ड पर कॉपी हो जाता है। सेटिंग्स में पेन स्टाइल, ग्रिड और आउटलाइन बदलें।</string>
+    <string name="guide_step3_action">सेटिंग्स खोलें</string>
+    <string name="guide_privacy_title">100% ऑफ़लाइन और सुरक्षित</string>
+    <string name="guide_privacy_desc">Doodle Keyboard इंटरनेट अनुमति नहीं मांगता, कोई विज्ञापन नहीं दिखाता और कोई डेटा संग्रह नहीं करता।</string>
+
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="settings_pen_style_title">पेन स्टाइल</string>
+    <string name="settings_show_grid">ग्रिड बैकग्राउंड</string>
+    <string name="settings_sticker_outline">आउटलाइन</string>
+    <string name="settings_outline_color">आउटलाइन रंग</string>
+    <string name="settings_preview_title">पूर्वावलोकन</string>
+
+    <string name="toast_unsupported_field">यह ऐप सीधे स्टिकर सपोर्ट नहीं करता। क्लिपबोर्ड पर कॉपी किया गया।</string>
+
+    <string name="settings_test_title">कीबोर्ड आज़माएं</string>
+    <string name="btn_test_back">वापस</string>
+    <string name="btn_eraser">इरेज़र</string>
+    <string name="clear_undo_label">साफ़ · पूर्ववत</string>
+</resources>

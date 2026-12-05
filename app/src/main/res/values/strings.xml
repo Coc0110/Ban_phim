@@ -2,50 +2,50 @@
 <resources>
     <string name="app_name">Doodle Keyboard</string>
     <string name="ime_name">Doodle Keyboard</string>
-    <string name="btn_back_keyboard">Quay lại bàn phím thường</string>
-    <string name="btn_bg_color">Màu nền bảng vẽ</string>
-    <string name="btn_pen_color">Màu bút</string>
-    <string name="btn_brush_size">Kích thước nét bút</string>
-    <string name="btn_undo">Hoàn tác</string>
-    <string name="btn_redo">Lùi hoàn tác</string>
-    <string name="btn_clear">Xóa hết</string>
-    <string name="btn_send">Gửi nhãn dán</string>
-    <string name="btn_send_short">GỬI</string>
+    <string name="btn_back_keyboard">Back to regular keyboard</string>
+    <string name="btn_bg_color">Canvas color</string>
+    <string name="btn_pen_color">Pen color</string>
+    <string name="btn_brush_size">Brush size</string>
+    <string name="btn_undo">Undo</string>
+    <string name="btn_redo">Redo</string>
+    <string name="btn_clear">Clear all</string>
+    <string name="btn_send">Send sticker</string>
+    <string name="btn_send_short">SEND</string>
 
     <string name="setup_title">Doodle Keyboard</string>
-    <string name="btn_enable_keyboard">Bật</string>
-    <string name="btn_keyboard_enabled">Đã bật</string>
-    <string name="btn_open_settings">Cài đặt</string>
-    <string name="btn_open_guide">Hướng dẫn</string>
+    <string name="btn_enable_keyboard">Enable</string>
+    <string name="btn_keyboard_enabled">Enabled</string>
+    <string name="btn_open_settings">Settings</string>
+    <string name="btn_open_guide">Guide</string>
     <string name="status_on">ON</string>
     <string name="status_off">OFF</string>
 
-    <string name="guide_title">Hướng dẫn sử dụng</string>
-    <string name="guide_step1_title">1. Bật bàn phím</string>
-    <string name="guide_step1_desc">Mở Cài đặt bàn phím hệ thống và bật công tắc Doodle Keyboard.</string>
-    <string name="guide_step1_action">Mở cài đặt bàn phím</string>
-    <string name="guide_status_enabled">Đã bật</string>
-    <string name="guide_status_disabled">Chưa bật</string>
-    <string name="guide_step2_title">2. Chuyển sang Doodle Keyboard</string>
-    <string name="guide_step2_desc">Khi đang nhắn tin, chạm biểu tượng bàn phím hoặc quả cầu ở góc dưới để chọn Doodle Keyboard.</string>
-    <string name="guide_step2_action">Thử chọn bàn phím</string>
-    <string name="guide_step3_title">3. Vẽ &amp; gửi nhãn dán</string>
-    <string name="guide_step3_desc">Vẽ tự do, chỉnh màu sắc/cỡ nét hoặc tẩy, rồi bấm nút Gửi. Nếu ứng dụng chat không hỗ trợ chèn ảnh trực tiếp, nhãn dán sẽ được sao chép vào bộ nhớ tạm để bạn dán nhanh. Bạn có thể tùy chỉnh kiểu bút, nền ô lưới và viền trong Cài đặt.</string>
-    <string name="guide_step3_action">Mở Cài đặt</string>
-    <string name="guide_privacy_title">100% Offline &amp; Riêng tư</string>
-    <string name="guide_privacy_desc">Doodle Keyboard không xin quyền Internet, không quảng cáo và không thu thập nội dung gõ hay nét vẽ của bạn.</string>
+    <string name="guide_title">How to use</string>
+    <string name="guide_step1_title">1. Enable keyboard</string>
+    <string name="guide_step1_desc">Open system keyboard settings and turn on Doodle Keyboard.</string>
+    <string name="guide_step1_action">Open keyboard settings</string>
+    <string name="guide_status_enabled">Enabled</string>
+    <string name="guide_status_disabled">Not enabled</string>
+    <string name="guide_step2_title">2. Switch to Doodle Keyboard</string>
+    <string name="guide_step2_desc">While chatting, tap the keyboard or globe icon in the bottom corner to pick Doodle Keyboard.</string>
+    <string name="guide_step2_action">Try keyboard switcher</string>
+    <string name="guide_step3_title">3. Draw &amp; send stickers</string>
+    <string name="guide_step3_desc">Sketch freely, adjust color, size, or eraser, then tap Send. If a chat app does not support direct stickers, the sticker is copied to your clipboard for quick pasting. Customize pen style, grid, and outline in Settings.</string>
+    <string name="guide_step3_action">Open Settings</string>
+    <string name="guide_privacy_title">100% Offline &amp; Private</string>
+    <string name="guide_privacy_desc">Doodle Keyboard requests no Internet permission, shows no ads, and collects zero keystrokes or drawings.</string>
 
-    <string name="settings_title">Cài đặt</string>
-    <string name="settings_pen_style_title">Nét bút</string>
-    <string name="settings_show_grid">Nền ô lưới</string>
-    <string name="settings_sticker_outline">Viền</string>
-    <string name="settings_outline_color">Màu viền</string>
-    <string name="settings_preview_title">Mẫu xem trước</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_pen_style_title">Pen style</string>
+    <string name="settings_show_grid">Grid background</string>
+    <string name="settings_sticker_outline">Outline</string>
+    <string name="settings_outline_color">Outline color</string>
+    <string name="settings_preview_title">Preview</string>
 
-    <string name="toast_unsupported_field">Ứng dụng này không hỗ trợ nhận nhãn dán trực tiếp. Đã sao chép vào bộ nhớ tạm.</string>
-    
-    <string name="settings_test_title">Bàn phím thử</string>
-    <string name="btn_test_back">Quay lại</string>
-    <string name="btn_eraser">Tẩy</string>
-    <string name="clear_undo_label">Đã xóa · Hoàn tác</string>
+    <string name="toast_unsupported_field">This app doesn\'t support direct stickers. Copied to clipboard.</string>
+
+    <string name="settings_test_title">Test keyboard</string>
+    <string name="btn_test_back">Back</string>
+    <string name="btn_eraser">Eraser</string>
+    <string name="clear_undo_label">Cleared · Undo</string>
 </resources>

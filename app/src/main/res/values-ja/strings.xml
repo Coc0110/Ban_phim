@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Doodle Keyboard</string>
+    <string name="ime_name">Doodle Keyboard</string>
+    <string name="btn_back_keyboard">通常のキーボードに戻る</string>
+    <string name="btn_bg_color">キャンバスの背景色</string>
+    <string name="btn_pen_color">ペンの色</string>
+    <string name="btn_brush_size">ペンの太さ</string>
+    <string name="btn_undo">元に戻す</string>
+    <string name="btn_redo">やり直す</string>
+    <string name="btn_clear">すべて消去</string>
+    <string name="btn_send">ステッカーを送信</string>
+    <string name="btn_send_short">送信</string>
+
+    <string name="setup_title">Doodle Keyboard</string>
+    <string name="btn_enable_keyboard">有効にする</string>
+    <string name="btn_keyboard_enabled">有効</string>
+    <string name="btn_open_settings">設定</string>
+    <string name="btn_open_guide">使い方</string>
+    <string name="status_on">ON</string>
+    <string name="status_off">OFF</string>
+
+    <string name="guide_title">使い方ガイド</string>
+    <string name="guide_step1_title">1. キーボードを有効にする</string>
+    <string name="guide_step1_desc">システムのキーボード設定を開き、Doodle Keyboard をオンにします。</string>
+    <string name="guide_step1_action">キーボード設定を開く</string>
+    <string name="guide_status_enabled">有効</string>
+    <string name="guide_status_disabled">未設定</string>
+    <string name="guide_step2_title">2. Doodle Keyboard に切り替える</string>
+    <string name="guide_step2_desc">チャット中に画面下のキーボードまたは地球儀アイコンをタップして Doodle Keyboard を選びます。</string>
+    <string name="guide_step2_action">キーボード選択を試す</string>
+    <string name="guide_step3_title">3. 描いてステッカーを送る</string>
+    <string name="guide_step3_desc">自由に描いて色・太さ・消しゴムを調整し、送信をタップします。直接貼り付け非対応のアプリではクリップボードにコピーされます。設定でペン種別・方眼・縁取りを変更できます。</string>
+    <string name="guide_step3_action">設定を開く</string>
+    <string name="guide_privacy_title">完全オフライン＆プライバシー保護</string>
+    <string name="guide_privacy_desc">インターネット権限は不要で、広告もなく、入力内容やイラストを収集しません。</string>
+
+    <string name="settings_title">設定</string>
+    <string name="settings_pen_style_title">ペンの種類</string>
+    <string name="settings_show_grid">方眼背景</string>
+    <string name="settings_sticker_outline">縁取り</string>
+    <string name="settings_outline_color">縁取りの色</string>
+    <string name="settings_preview_title">プレビュー</string>
+
+    <string name="toast_unsupported_field">このアプリは直接送信に非対応です。クリップボードにコピーしました。</string>
+
+    <string name="settings_test_title">キーボードを試す</string>
+    <string name="btn_test_back">戻る</string>
+    <string name="btn_eraser">消しゴム</string>
+    <string name="clear_undo_label">消去済み · 元に戻す</string>
+</resources>

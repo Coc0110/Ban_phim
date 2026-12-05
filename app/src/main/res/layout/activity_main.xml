@@ -43,7 +43,7 @@
                 android:textStyle="bold" />
 
             <LinearLayout
-                android:layout_width="180dp"
+                android:layout_width="186dp"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="28dp"
                 android:orientation="vertical">
@@ -53,67 +53,84 @@
                     android:layout_width="match_parent"
                     android:layout_height="58dp" />
 
-                <LinearLayout
+                <FrameLayout
                     android:id="@+id/btnOpenSettings"
                     android:layout_width="match_parent"
                     android:layout_height="58dp"
                     android:layout_marginTop="14dp"
                     android:background="@drawable/toggle_settings_bg"
                     android:clickable="true"
-                    android:focusable="true"
-                    android:gravity="center"
-                    android:orientation="horizontal"
-                    android:paddingHorizontal="12dp">
+                    android:focusable="true">
 
-                    <ImageView
-                        android:layout_width="26dp"
-                        android:layout_height="26dp"
-                        android:contentDescription="@null"
-                        android:src="@drawable/ic_settings"
-                        android:tint="#FFFFFF" />
+                    <FrameLayout
+                        android:layout_width="46dp"
+                        android:layout_height="46dp"
+                        android:layout_gravity="start|center_vertical"
+                        android:layout_marginStart="6dp"
+                        android:background="@drawable/knob_circle_white"
+                        android:elevation="2dp">
+
+                        <ImageView
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:layout_gravity="center"
+                            android:contentDescription="@null"
+                            android:src="@drawable/ic_settings"
+                            android:tint="#2464C5" />
+                    </FrameLayout>
 
                     <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginStart="8dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
                         android:ellipsize="end"
                         android:fontFamily="sans-serif-medium"
+                        android:gravity="center"
                         android:maxLines="1"
+                        android:paddingStart="38dp"
+                        android:paddingEnd="15dp"
                         android:text="@string/btn_open_settings"
                         android:textColor="#FFFFFF"
-                        android:textSize="19sp" />
-                </LinearLayout>
+                        android:textSize="18sp" />
+                </FrameLayout>
 
-                <LinearLayout
+                <FrameLayout
                     android:id="@+id/btnOpenGuide"
                     android:layout_width="match_parent"
                     android:layout_height="58dp"
                     android:layout_marginTop="14dp"
                     android:background="@drawable/toggle_guide_bg"
                     android:clickable="true"
-                    android:focusable="true"
-                    android:gravity="center"
-                    android:orientation="horizontal"
-                    android:paddingHorizontal="12dp">
+                    android:focusable="true">
 
-                    <ImageView
-                        android:layout_width="26dp"
-                        android:layout_height="26dp"
-                        android:contentDescription="@null"
-                        android:src="@drawable/ic_help"
-                        android:tint="@color/text_primary" />
+                    <FrameLayout
+                        android:layout_width="46dp"
+                        android:layout_height="46dp"
+                        android:layout_gravity="start|center_vertical"
+                        android:layout_marginStart="6dp"
+                        android:background="@drawable/knob_circle_soft">
+
+                        <ImageView
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:layout_gravity="center"
+                            android:contentDescription="@null"
+                            android:src="@drawable/ic_help"
+                            android:tint="@color/text_primary" />
+                    </FrameLayout>
 
                     <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginStart="8dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
                         android:ellipsize="end"
                         android:fontFamily="sans-serif-medium"
+                        android:gravity="center"
                         android:maxLines="1"
+                        android:paddingStart="38dp"
+                        android:paddingEnd="15dp"
                         android:text="@string/btn_open_guide"
                         android:textColor="@color/text_primary"
-                        android:textSize="19sp" />
-                </LinearLayout>
+                        android:textSize="18sp" />
+                </FrameLayout>
             </LinearLayout>
 
         </LinearLayout>

@@ -3,6 +3,7 @@ package com.banphim
 import android.content.Context
 import android.content.Intent
 import android.graphics.Color
+import android.os.Looper
 import android.view.View
 import android.view.ViewParent
 import android.view.inputmethod.InputMethodInfo
@@ -26,6 +27,7 @@ import org.robolectric.RobolectricTestRunner
 import org.robolectric.Shadows
 import org.robolectric.annotation.Config
 import org.robolectric.shadows.ShadowDialog
+import java.time.Duration
 
 @RunWith(RobolectricTestRunner::class)
 class MainActivityTest {
@@ -76,6 +78,29 @@ class MainActivityTest {
         Shadows.shadowOf(imm).setEnabledInputMethodInfoList(emptyList())
         activity.onWindowFocusChanged(true)
         assertFalse(toggle.isOn)
+    }
+
+    @Test
+    fun `returning from keyboard settings delays toggle transition by 500ms`() {
+        val controller = Robolectric.buildActivity(MainActivity::class.java).setup()
+        val activity = controller.get()
+        val toggle = activity.findViewById<PillToggleView>(R.id.btnToggleKeyboard)
+        assertFalse(toggle.isOn)
+
+        toggle.performClick()
+        controller.pause()
+        val imm = activity.getSystemService(Context.INPUT_METHOD_SERVICE) as InputMethodManager
+        val imi = InputMethodInfo(activity.packageName, "com.banphim.ime.DrawingKeyboardService", "Doodle Keyboard", "com.banphim.MainActivity")
+        Shadows.shadowOf(imm).setEnabledInputMethodInfoList(listOf(imi))
+
+        controller.resume()
+        assertFalse("Toggle should wait 500ms before animating on return", toggle.isOn)
+
+        Shadows.shadowOf(Looper.getMainLooper()).idleFor(Duration.ofMillis(450))
+        assertFalse(toggle.isOn)
+
+        Shadows.shadowOf(Looper.getMainLooper()).idleFor(Duration.ofMillis(100))
+        assertTrue(toggle.isOn)
     }
 
     @Test

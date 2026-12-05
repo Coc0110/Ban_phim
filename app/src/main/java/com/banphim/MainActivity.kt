@@ -2,6 +2,8 @@ package com.banphim
 
 import android.content.Intent
 import android.os.Bundle
+import android.os.Handler
+import android.os.Looper
 import android.provider.Settings
 import android.view.View
 import android.view.inputmethod.InputMethodManager
@@ -38,13 +40,18 @@ class MainActivity : AppCompatActivity() {
 
     private lateinit var btnToggleKeyboard: PillToggleView
     private lateinit var btnLanguage: Button
+    private val mainHandler = Handler(Looper.getMainLooper())
+    private var pendingToggleAnimate = false
+    private var pendingToggleRunnable: Runnable? = null
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
 
         btnToggleKeyboard = findViewById(R.id.btnToggleKeyboard)
+        btnToggleKeyboard.setOn(isKeyboardEnabled(), animate = false)
         btnToggleKeyboard.setOnClickListener {
+            pendingToggleAnimate = true
             startActivity(Intent(Settings.ACTION_INPUT_METHOD_SETTINGS))
         }
 
@@ -74,10 +81,33 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
-    private fun refreshKeyboardStatus() {
+    override fun onDestroy() {
+        pendingToggleRunnable?.let { mainHandler.removeCallbacks(it) }
+        pendingToggleRunnable = null
+        super.onDestroy()
+    }
+
+    private fun isKeyboardEnabled(): Boolean {
         val imm = getSystemService(INPUT_METHOD_SERVICE) as? InputMethodManager
-        val isEnabled = imm?.enabledInputMethodList?.any { it.packageName == packageName } == true
-        btnToggleKeyboard.setOn(isEnabled)
+        return imm?.enabledInputMethodList?.any { it.packageName == packageName } == true
+    }
+
+    private fun refreshKeyboardStatus() {
+        val isEnabled = isKeyboardEnabled()
+        if (pendingToggleAnimate) {
+            pendingToggleAnimate = false
+            if (isEnabled != btnToggleKeyboard.isOn) {
+                pendingToggleRunnable?.let { mainHandler.removeCallbacks(it) }
+                val runnable = Runnable {
+                    pendingToggleRunnable = null
+                    btnToggleKeyboard.setOn(isEnabled, animate = true)
+                }
+                pendingToggleRunnable = runnable
+                mainHandler.postDelayed(runnable, TOGGLE_RETURN_ANIM_DELAY_MS)
+            }
+        } else if (pendingToggleRunnable == null) {
+            btnToggleKeyboard.setOn(isEnabled, animate = false)
+        }
     }
 
     private fun currentLanguageTag(): String {
@@ -141,5 +171,9 @@ class MainActivity : AppCompatActivity() {
             }
             .setNegativeButton(android.R.string.cancel, null)
             .show()
+    }
+
+    private companion object {
+        const val TOGGLE_RETURN_ANIM_DELAY_MS = 500L
     }
 }

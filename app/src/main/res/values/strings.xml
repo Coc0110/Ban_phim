@@ -16,8 +16,24 @@
     <string name="btn_enable_keyboard">Bật</string>
     <string name="btn_keyboard_enabled">Đã bật</string>
     <string name="btn_open_settings">Cài đặt</string>
+    <string name="btn_open_guide">Hướng dẫn</string>
     <string name="status_on">ON</string>
     <string name="status_off">OFF</string>
+
+    <string name="guide_title">Hướng dẫn sử dụng</string>
+    <string name="guide_step1_title">1. Bật bàn phím</string>
+    <string name="guide_step1_desc">Mở Cài đặt bàn phím hệ thống và bật công tắc Doodle Keyboard.</string>
+    <string name="guide_step1_action">Mở cài đặt bàn phím</string>
+    <string name="guide_status_enabled">Đã bật</string>
+    <string name="guide_status_disabled">Chưa bật</string>
+    <string name="guide_step2_title">2. Chuyển sang Doodle Keyboard</string>
+    <string name="guide_step2_desc">Khi đang nhắn tin, chạm biểu tượng bàn phím hoặc quả cầu ở góc dưới để chọn Doodle Keyboard.</string>
+    <string name="guide_step2_action">Thử chọn bàn phím</string>
+    <string name="guide_step3_title">3. Vẽ &amp; gửi nhãn dán</string>
+    <string name="guide_step3_desc">Vẽ tự do, chỉnh màu sắc/cỡ nét hoặc tẩy, rồi bấm nút Gửi. Nếu ứng dụng chat không hỗ trợ chèn ảnh trực tiếp, nhãn dán sẽ được sao chép vào bộ nhớ tạm để bạn dán nhanh. Bạn có thể tùy chỉnh kiểu bút, nền ô lưới và viền trong Cài đặt.</string>
+    <string name="guide_step3_action">Mở Cài đặt</string>
+    <string name="guide_privacy_title">100% Offline &amp; Riêng tư</string>
+    <string name="guide_privacy_desc">Doodle Keyboard không xin quyền Internet, không quảng cáo và không thu thập nội dung gõ hay nét vẽ của bạn.</string>
 
     <string name="settings_title">Cài đặt</string>
     <string name="settings_pen_style_title">Nét bút</string>

@@ -24,6 +24,10 @@ class MainActivity : AppCompatActivity() {
         findViewById<Button>(R.id.btnOpenSettings).setOnClickListener {
             startActivity(Intent(this, SettingsActivity::class.java))
         }
+
+        findViewById<Button>(R.id.btnOpenGuide).setOnClickListener {
+            startActivity(Intent(this, GuideActivity::class.java))
+        }
     }
 
     override fun onResume() {

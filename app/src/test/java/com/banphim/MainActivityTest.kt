@@ -1,5 +1,6 @@
 package com.banphim
 
+import android.content.Intent
 import android.graphics.Color
 import android.widget.Button
 import com.banphim.ui.GridPaperView
@@ -11,18 +12,28 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.Robolectric
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.Shadows
 import org.robolectric.annotation.Config
 
 @RunWith(RobolectricTestRunner::class)
 class MainActivityTest {
     @Test
-    fun `main activity displays toggle, settings button, grid paper, and no ad slot`() {
+    fun `main activity displays toggle, settings, guide buttons, grid paper, and no ad slot`() {
         val activity = Robolectric.buildActivity(MainActivity::class.java).setup().get()
         assertNotNull(activity.findViewById<PillToggleView>(R.id.btnToggleKeyboard))
         assertNotNull(activity.findViewById<Button>(R.id.btnOpenSettings))
+        assertNotNull(activity.findViewById<Button>(R.id.btnOpenGuide))
         assertNotNull(activity.findViewById<GridPaperView>(R.id.gridPaperBg))
         val adId = activity.resources.getIdentifier("adBannerSlot", "id", activity.packageName)
         assertEquals(0, adId)
+    }
+
+    @Test
+    fun `clicking guide button opens GuideActivity`() {
+        val activity = Robolectric.buildActivity(MainActivity::class.java).setup().get()
+        activity.findViewById<Button>(R.id.btnOpenGuide).performClick()
+        val nextIntent: Intent = Shadows.shadowOf(activity).nextStartedActivity
+        assertEquals(GuideActivity::class.java.name, nextIntent.component?.className)
     }
 
     @Test

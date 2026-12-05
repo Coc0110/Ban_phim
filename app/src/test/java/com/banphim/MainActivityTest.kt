@@ -1,9 +1,9 @@
 package com.banphim
 
 import android.graphics.Color
-import android.view.View
 import android.widget.Button
 import com.banphim.ui.GridPaperView
+import com.banphim.ui.PillToggleView
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertTrue
@@ -16,12 +16,13 @@ import org.robolectric.annotation.Config
 @RunWith(RobolectricTestRunner::class)
 class MainActivityTest {
     @Test
-    fun `main activity displays banner toggle, settings button, grid paper, and ad slot`() {
+    fun `main activity displays toggle, settings button, grid paper, and no ad slot`() {
         val activity = Robolectric.buildActivity(MainActivity::class.java).setup().get()
-        assertNotNull(activity.findViewById<Button>(R.id.btnToggleKeyboard))
+        assertNotNull(activity.findViewById<PillToggleView>(R.id.btnToggleKeyboard))
         assertNotNull(activity.findViewById<Button>(R.id.btnOpenSettings))
-        assertNotNull(activity.findViewById<View>(R.id.adBannerSlot))
         assertNotNull(activity.findViewById<GridPaperView>(R.id.gridPaperBg))
+        val adId = activity.resources.getIdentifier("adBannerSlot", "id", activity.packageName)
+        assertEquals(0, adId)
     }
 
     @Test

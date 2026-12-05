@@ -8,8 +8,6 @@
     <color name="input_bg">#16181D</color>
     <color name="btn_secondary_bg">#222938</color>
     <color name="btn_secondary_stroke">#394B6E</color>
-    <color name="ad_slot_bg">#EB1B1D23</color>
-    <color name="ad_slot_text">#8E97A8</color>
     <color name="badge_done_bg">#1B3A24</color>
     <color name="badge_pending_bg">#3D2612</color>
     <color name="text_primary">#F3F5F9</color>

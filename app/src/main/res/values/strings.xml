@@ -26,7 +26,6 @@
     <string name="settings_outline_color">Màu viền</string>
     <string name="settings_preview_title">Mẫu xem trước</string>
 
-    <string name="ad_placeholder_label">Vùng gắn quảng cáo (AdMob Banner)</string>
     <string name="toast_unsupported_field">Ứng dụng này không hỗ trợ nhận nhãn dán trực tiếp. Đã sao chép vào bộ nhớ tạm.</string>
     
     <string name="settings_test_title">Bàn phím thử</string>

@@ -67,8 +67,10 @@ class DrawingKeyboardService : InputMethodService() {
             contentUri,
             mimeType
         )
-        val accepted = currentInputEditorInfo?.let { EditorInfoCompat.getContentMimeTypes(it).joinToString(",") } ?: "none"
-        Log.d("BanPhimIME", "sendSticker pkg=${currentInputEditorInfo?.packageName} accepted=[$accepted] chosen=$mimeType committed=$committed")
+        if (BuildConfig.DEBUG) {
+            val accepted = currentInputEditorInfo?.let { EditorInfoCompat.getContentMimeTypes(it).joinToString(",") } ?: "none"
+            Log.d("BanPhimIME", "sendSticker pkg=${currentInputEditorInfo?.packageName} accepted=[$accepted] chosen=$mimeType committed=$committed")
+        }
 
         if (committed) {
             drawingView.clear()

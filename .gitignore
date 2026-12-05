@@ -9,3 +9,6 @@ captures/
 .externalNativeBuild/
 .cxx/
 .superpowers/
+keystore.properties
+*.jks
+*.keystore

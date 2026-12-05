@@ -1,7 +1,10 @@
 package com.banphim
 
+import android.content.Context
 import android.graphics.Color
 import android.provider.Settings
+import android.view.inputmethod.InputMethodInfo
+import android.view.inputmethod.InputMethodManager
 import android.widget.Button
 import android.widget.ImageButton
 import android.widget.TextView
@@ -31,6 +34,37 @@ class GuideActivityTest {
 
         val status = activity.findViewById<TextView>(R.id.guideStep1Status)
         assertEquals(activity.getString(R.string.guide_status_disabled), status.text.toString())
+    }
+
+    @Test
+    fun `step 1 status updates on resume and window focus when keyboard enabled`() {
+        val controller = Robolectric.buildActivity(GuideActivity::class.java).setup()
+        val activity = controller.get()
+        val status = activity.findViewById<TextView>(R.id.guideStep1Status)
+        assertEquals(activity.getString(R.string.guide_status_disabled), status.text.toString())
+
+        val imm = activity.getSystemService(Context.INPUT_METHOD_SERVICE) as InputMethodManager
+        val imi = InputMethodInfo(activity.packageName, "com.banphim.ime.DrawingKeyboardService", "Doodle Keyboard", "com.banphim.MainActivity")
+        Shadows.shadowOf(imm).setEnabledInputMethodInfoList(listOf(imi))
+
+        controller.resume()
+        assertEquals(activity.getString(R.string.guide_status_enabled), status.text.toString())
+
+        Shadows.shadowOf(imm).setEnabledInputMethodInfoList(emptyList())
+        activity.onWindowFocusChanged(true)
+        assertEquals(activity.getString(R.string.guide_status_disabled), status.text.toString())
+    }
+
+    @Test
+    fun `null InputMethodManager shows disabled status and ignores switch tap safely`() {
+        val controller = Robolectric.buildActivity(GuideActivity::class.java).setup()
+        val activity = controller.get()
+        Shadows.shadowOf(activity.application).setSystemService(Context.INPUT_METHOD_SERVICE, null)
+
+        controller.resume()
+        val status = activity.findViewById<TextView>(R.id.guideStep1Status)
+        assertEquals(activity.getString(R.string.guide_status_disabled), status.text.toString())
+        activity.findViewById<Button>(R.id.btnGuideSwitchKeyboard).performClick()
     }
 
     @Test

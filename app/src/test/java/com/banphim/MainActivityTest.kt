@@ -1,11 +1,18 @@
 package com.banphim
 
+import android.content.Context
 import android.content.Intent
 import android.graphics.Color
+import android.view.ViewParent
+import android.view.inputmethod.InputMethod
+import android.view.inputmethod.InputMethodInfo
+import android.view.inputmethod.InputMethodManager
 import android.widget.Button
+import android.widget.ScrollView
 import com.banphim.ui.GridPaperView
 import com.banphim.ui.PillToggleView
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -22,10 +29,41 @@ class MainActivityTest {
         val activity = Robolectric.buildActivity(MainActivity::class.java).setup().get()
         assertNotNull(activity.findViewById<PillToggleView>(R.id.btnToggleKeyboard))
         assertNotNull(activity.findViewById<Button>(R.id.btnOpenSettings))
-        assertNotNull(activity.findViewById<Button>(R.id.btnOpenGuide))
+        val btnGuide = activity.findViewById<Button>(R.id.btnOpenGuide)
+        assertNotNull(btnGuide)
         assertNotNull(activity.findViewById<GridPaperView>(R.id.gridPaperBg))
         val adId = activity.resources.getIdentifier("adBannerSlot", "id", activity.packageName)
         assertEquals(0, adId)
+
+        var parent: ViewParent? = btnGuide.parent
+        var insideScrollView = false
+        while (parent != null) {
+            if (parent is ScrollView) {
+                insideScrollView = true
+                break
+            }
+            parent = parent.parent
+        }
+        assertTrue("btnOpenGuide must be inside a ScrollView for landscape/small screens", insideScrollView)
+    }
+
+    @Test
+    fun `toggle reflects enabled IME state on resume and window focus`() {
+        val controller = Robolectric.buildActivity(MainActivity::class.java).setup()
+        val activity = controller.get()
+        val toggle = activity.findViewById<PillToggleView>(R.id.btnToggleKeyboard)
+        assertFalse(toggle.isOn)
+
+        val imm = activity.getSystemService(Context.INPUT_METHOD_SERVICE) as InputMethodManager
+        val imi = InputMethodInfo(activity.packageName, "com.banphim.ime.DrawingKeyboardService", "Doodle Keyboard", "com.banphim.MainActivity")
+        Shadows.shadowOf(imm).setEnabledInputMethodInfoList(listOf(imi))
+
+        controller.resume()
+        assertTrue(toggle.isOn)
+
+        Shadows.shadowOf(imm).setEnabledInputMethodInfoList(emptyList())
+        activity.onWindowFocusChanged(true)
+        assertFalse(toggle.isOn)
     }
 
     @Test

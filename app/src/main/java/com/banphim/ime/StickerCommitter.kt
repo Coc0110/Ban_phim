@@ -16,9 +16,25 @@ object StickerCommitter {
     private const val MIME_IMAGE_ANY = "image/*"
     private const val MIME_ANY = "*/*"
 
+    // Instagram/TikTok DM flatten static WebP/PNG into opaque photos; transparent GIF keeps alpha in some chat flows
+    private val gifPreferredPackages = setOf(
+        "com.instagram.android",
+        "com.instagram.lite",
+        "com.ss.android.ugc.trill",
+        "com.zhiliaoapp.musically",
+        "com.ss.android.ugc.trill.go",
+        "com.zhiliaoapp.musically.go"
+    )
+
     fun preferredMimeType(editorInfo: EditorInfo?): String? {
         if (editorInfo == null) return null
         val mimeTypes = EditorInfoCompat.getContentMimeTypes(editorInfo)
+        val explicitStickerMime = mimeTypes.firstOrNull {
+            it.contains("sticker", ignoreCase = true) &&
+                (it.startsWith("image/webp", ignoreCase = true) || it.startsWith("image/png", ignoreCase = true))
+        }
+        if (explicitStickerMime != null) return explicitStickerMime
+
         val acceptsWildcard = mimeTypes.any {
             it.equals(MIME_IMAGE_ANY, ignoreCase = true) || it.equals(MIME_ANY, ignoreCase = true)
         }
@@ -26,6 +42,7 @@ object StickerCommitter {
         val acceptsPng = acceptsWildcard || mimeTypes.any { it.equals(MIME_PNG, ignoreCase = true) }
         val acceptsGif = acceptsWildcard || mimeTypes.any { it.equals(MIME_GIF, ignoreCase = true) }
 
+        if (editorInfo.packageName in gifPreferredPackages && acceptsGif) return MIME_GIF
         if (acceptsWebp) return MIME_WEBP
         if (acceptsPng) return MIME_PNG
         if (acceptsGif) return MIME_GIF

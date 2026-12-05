@@ -4,12 +4,14 @@ import android.content.ClipData
 import android.content.ClipboardManager
 import android.content.Context
 import android.inputmethodservice.InputMethodService
+import android.util.Log
 import android.view.View
 import android.view.inputmethod.EditorInfo
 import android.widget.Toast
 import androidx.core.content.FileProvider
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import androidx.core.view.inputmethod.EditorInfoCompat
 import com.banphim.BuildConfig
 import com.banphim.R
 
@@ -65,6 +67,8 @@ class DrawingKeyboardService : InputMethodService() {
             contentUri,
             mimeType
         )
+        val accepted = currentInputEditorInfo?.let { EditorInfoCompat.getContentMimeTypes(it).joinToString(",") } ?: "none"
+        Log.d("BanPhimIME", "sendSticker pkg=${currentInputEditorInfo?.packageName} accepted=[$accepted] chosen=$mimeType committed=$committed")
 
         if (committed) {
             drawingView.clear()

@@ -144,4 +144,20 @@ class StickerRendererTest {
         assertNotNull(bmp)
         assertTrue(bmp!!.width > 0 && bmp.height > 0)
     }
+
+    @Test
+    fun `renderToFile writes webp file for custom sticker webp mime`() {
+        val stroke = Stroke(
+            path = Path().apply { moveTo(0f, 0f); lineTo(50f, 50f) },
+            color = Color.BLUE,
+            strokeWidth = 10f,
+            bounds = RectF(0f, 0f, 50f, 50f)
+        )
+        val dir = createTempDirectory("stickers_wasticker").toFile()
+        val file = StickerRenderer.renderToFile(listOf(stroke), dir, "image/webp.wasticker")
+        assertNotNull(file)
+        assertTrue(file!!.name.endsWith(".webp"))
+        assertTrue(file.exists() && file.length() > 0L)
+        dir.deleteRecursively()
+    }
 }

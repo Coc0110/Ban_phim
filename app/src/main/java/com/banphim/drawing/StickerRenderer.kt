@@ -243,8 +243,8 @@ object StickerRenderer {
             }
         }
 
-        val isGif = mimeType.equals("image/gif", ignoreCase = true)
-        val isWebp = mimeType.equals("image/webp", ignoreCase = true)
+        val isGif = mimeType.startsWith("image/gif", ignoreCase = true)
+        val isWebp = mimeType.startsWith("image/webp", ignoreCase = true)
         val ext = when {
             isGif -> "gif"
             isWebp -> "webp"

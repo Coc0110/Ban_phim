@@ -3,17 +3,21 @@ package com.banphim
 import android.content.Context
 import android.content.Intent
 import android.graphics.Color
+import android.view.View
 import android.view.ViewParent
-import android.view.inputmethod.InputMethod
 import android.view.inputmethod.InputMethodInfo
 import android.view.inputmethod.InputMethodManager
 import android.widget.Button
 import android.widget.ScrollView
+import androidx.appcompat.app.AppCompatDelegate
+import androidx.core.os.LocaleListCompat
 import com.banphim.ui.GridPaperView
 import com.banphim.ui.PillToggleView
+import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull
+import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -25,12 +29,18 @@ import org.robolectric.shadows.ShadowDialog
 
 @RunWith(RobolectricTestRunner::class)
 class MainActivityTest {
+
+    @After
+    fun resetAppLocales() {
+        AppCompatDelegate.setApplicationLocales(LocaleListCompat.getEmptyLocaleList())
+    }
+
     @Test
     fun `main activity displays toggle, settings, guide buttons, grid paper, and no ad slot`() {
         val activity = Robolectric.buildActivity(MainActivity::class.java).setup().get()
         assertNotNull(activity.findViewById<PillToggleView>(R.id.btnToggleKeyboard))
-        assertNotNull(activity.findViewById<Button>(R.id.btnOpenSettings))
-        val btnGuide = activity.findViewById<Button>(R.id.btnOpenGuide)
+        assertNotNull(activity.findViewById<View>(R.id.btnOpenSettings))
+        val btnGuide = activity.findViewById<View>(R.id.btnOpenGuide)
         assertNotNull(btnGuide)
         assertNotNull(activity.findViewById<Button>(R.id.btnLanguage))
         assertNotNull(activity.findViewById<GridPaperView>(R.id.gridPaperBg))
@@ -71,7 +81,7 @@ class MainActivityTest {
     @Test
     fun `clicking guide button opens GuideActivity`() {
         val activity = Robolectric.buildActivity(MainActivity::class.java).setup().get()
-        activity.findViewById<Button>(R.id.btnOpenGuide).performClick()
+        activity.findViewById<View>(R.id.btnOpenGuide).performClick()
         val nextIntent: Intent = Shadows.shadowOf(activity).nextStartedActivity
         assertEquals(GuideActivity::class.java.name, nextIntent.component?.className)
     }
@@ -83,6 +93,19 @@ class MainActivityTest {
         val dialog = ShadowDialog.getLatestDialog() as androidx.appcompat.app.AlertDialog
         assertTrue(dialog.isShowing)
         assertEquals(13, dialog.listView.count)
+    }
+
+    @Test
+    fun `language button shows globe for system default and country flag for custom locale`() {
+        val defaultActivity = Robolectric.buildActivity(MainActivity::class.java).setup().get()
+        val btnDefault = defaultActivity.findViewById<Button>(R.id.btnLanguage)
+        assertNotNull(btnDefault.compoundDrawablesRelative[0])
+
+        AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags("vi"))
+        val viActivity = Robolectric.buildActivity(MainActivity::class.java).setup().get()
+        val btnVi = viActivity.findViewById<Button>(R.id.btnLanguage)
+        assertNull(btnVi.compoundDrawablesRelative[0])
+        assertEquals("🇻🇳 VI", btnVi.text.toString())
     }
 
     @Test

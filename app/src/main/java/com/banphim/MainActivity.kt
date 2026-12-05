@@ -3,6 +3,7 @@ package com.banphim
 import android.content.Intent
 import android.os.Bundle
 import android.provider.Settings
+import android.view.View
 import android.view.inputmethod.InputMethodManager
 import android.widget.Button
 import androidx.appcompat.app.AlertDialog
@@ -13,21 +14,26 @@ import com.banphim.ui.PillToggleView
 
 class MainActivity : AppCompatActivity() {
 
-    private data class LanguageOption(val tag: String, val label: String, val badge: String)
+    private data class LanguageOption(
+        val tag: String,
+        val label: String,
+        val badge: String,
+        val flag: String
+    )
 
     private val languageOptions = listOf(
-        LanguageOption("en", "English", "EN"),
-        LanguageOption("vi", "Tiếng Việt", "VI"),
-        LanguageOption("id", "Bahasa Indonesia", "ID"),
-        LanguageOption("th", "ไทย", "TH"),
-        LanguageOption("ms", "Bahasa Melayu", "MS"),
-        LanguageOption("tl", "Filipino", "FIL"),
-        LanguageOption("ja", "日本語", "JA"),
-        LanguageOption("ko", "한국어", "KO"),
-        LanguageOption("zh-CN", "简体中文", "中文"),
-        LanguageOption("es", "Español", "ES"),
-        LanguageOption("pt-BR", "Português (Brasil)", "PT"),
-        LanguageOption("hi", "हिन्दी", "HI")
+        LanguageOption("en", "English", "EN", "🇺🇸"),
+        LanguageOption("vi", "Tiếng Việt", "VI", "🇻🇳"),
+        LanguageOption("id", "Bahasa Indonesia", "ID", "🇮🇩"),
+        LanguageOption("th", "ไทย", "TH", "🇹🇭"),
+        LanguageOption("ms", "Bahasa Melayu", "MS", "🇲🇾"),
+        LanguageOption("tl", "Filipino", "FIL", "🇵🇭"),
+        LanguageOption("ja", "日本語", "JA", "🇯🇵"),
+        LanguageOption("ko", "한국어", "KO", "🇰🇷"),
+        LanguageOption("zh-CN", "简体中文", "中文", "🇨🇳"),
+        LanguageOption("es", "Español", "ES", "🇪🇸"),
+        LanguageOption("pt-BR", "Português (Brasil)", "PT", "🇧🇷"),
+        LanguageOption("hi", "हिन्दी", "HI", "🇮🇳")
     )
 
     private lateinit var btnToggleKeyboard: PillToggleView
@@ -42,11 +48,11 @@ class MainActivity : AppCompatActivity() {
             startActivity(Intent(Settings.ACTION_INPUT_METHOD_SETTINGS))
         }
 
-        findViewById<Button>(R.id.btnOpenSettings).setOnClickListener {
+        findViewById<View>(R.id.btnOpenSettings).setOnClickListener {
             startActivity(Intent(this, SettingsActivity::class.java))
         }
 
-        findViewById<Button>(R.id.btnOpenGuide).setOnClickListener {
+        findViewById<View>(R.id.btnOpenGuide).setOnClickListener {
             startActivity(Intent(this, GuideActivity::class.java))
         }
 
@@ -84,14 +90,17 @@ class MainActivity : AppCompatActivity() {
 
     private fun refreshLanguageBadge() {
         val activeTag = currentLanguageTag()
-        val matched = if (activeTag.isNotEmpty()) {
-            matchOptionIndex(activeTag)
-        } else {
+        if (activeTag.isEmpty()) {
             val sysLocale = resources.configuration.locales[0]
-            val sysTag = sysLocale.toLanguageTag()
-            matchOptionIndex(sysTag).takeIf { it >= 0 } ?: 0
+            val idx = matchOptionIndex(sysLocale.toLanguageTag()).coerceAtLeast(0)
+            btnLanguage.setCompoundDrawablesRelativeWithIntrinsicBounds(R.drawable.ic_language, 0, 0, 0)
+            btnLanguage.text = languageOptions[idx].badge
+        } else {
+            val idx = matchOptionIndex(activeTag).coerceAtLeast(0)
+            val option = languageOptions[idx]
+            btnLanguage.setCompoundDrawablesRelativeWithIntrinsicBounds(0, 0, 0, 0)
+            btnLanguage.text = "${option.flag} ${option.badge}"
         }
-        btnLanguage.text = languageOptions[matched.coerceAtLeast(0)].badge
     }
 
     private fun matchOptionIndex(tag: String): Int {
@@ -112,8 +121,8 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun showLanguagePicker() {
-        val labels = arrayOf(getString(R.string.language_system_default)) +
-            languageOptions.map { it.label }.toTypedArray()
+        val labels = arrayOf("🌐 ${getString(R.string.language_system_default)}") +
+            languageOptions.map { "${it.flag} ${it.label}" }.toTypedArray()
         val activeTag = currentLanguageTag()
         val checkedIndex = if (activeTag.isEmpty()) 0 else (matchOptionIndex(activeTag) + 1).coerceAtLeast(0)
 

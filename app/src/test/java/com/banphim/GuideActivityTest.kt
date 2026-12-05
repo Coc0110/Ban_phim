@@ -7,6 +7,7 @@ import android.view.inputmethod.InputMethodInfo
 import android.view.inputmethod.InputMethodManager
 import android.widget.Button
 import android.widget.ImageButton
+import android.widget.ImageView
 import android.widget.TextView
 import com.banphim.ui.GridPaperView
 import org.junit.Assert.assertEquals
@@ -29,6 +30,7 @@ class GuideActivityTest {
         assertNotNull(activity.findViewById<ImageButton>(R.id.btnBackGuide))
         assertNotNull(activity.findViewById<TextView>(R.id.guideStep1Status))
         assertNotNull(activity.findViewById<Button>(R.id.btnGuideEnableKeyboard))
+        assertNotNull(activity.findViewById<ImageView>(R.id.imgGuideSwitchKeyboard))
         assertNotNull(activity.findViewById<Button>(R.id.btnGuideSwitchKeyboard))
         assertNotNull(activity.findViewById<Button>(R.id.btnGuideOpenSettings))
 

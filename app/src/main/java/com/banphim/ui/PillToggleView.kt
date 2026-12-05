@@ -115,12 +115,12 @@ class PillToggleView @JvmOverloads constructor(
         val cy = h / 2f
         canvas.drawCircle(cx, cy, r, knobPaint)
 
-        // Chu ON / OFF nam o phia doi dien nut tron, mo dan qua lai
+        // Chu ON / OFF nam o chinh giua nut, mo dan qua lai
         val textY = cy - (textPaint.descent() + textPaint.ascent()) / 2f
         textPaint.alpha = (255 * t).toInt()
-        canvas.drawText("ON", (w - h + pad) / 2f, textY, textPaint)
+        canvas.drawText("ON", w / 2f, textY, textPaint)
         textPaint.alpha = (255 * (1f - t)).toInt()
-        canvas.drawText("OFF", (w + h - pad) / 2f, textY, textPaint)
+        canvas.drawText("OFF", w / 2f, textY, textPaint)
 
         // Icon ban phim tren nut tron
         iconPaint.color = argb.evaluate(t, OFF_START, ON_START) as Int

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Doodle Keyboard</string>
+    <string name="ime_name">Doodle Keyboard</string>
+    <string name="btn_back_keyboard">Kembali ke papan ketik biasa</string>
+    <string name="btn_bg_color">Warna latar kanvas</string>
+    <string name="btn_pen_color">Warna pena</string>
+    <string name="btn_brush_size">Ukuran kuas</string>
+    <string name="btn_undo">Urungkan</string>
+    <string name="btn_redo">Ulangi</string>
+    <string name="btn_clear">Hapus semua</string>
+    <string name="btn_send">Kirim stiker</string>
+    <string name="btn_send_short">KIRIM</string>
+
+    <string name="setup_title">Doodle Keyboard</string>
+    <string name="btn_enable_keyboard">Aktifkan</string>
+    <string name="btn_keyboard_enabled">Aktif</string>
+    <string name="btn_open_settings">Pengaturan</string>
+    <string name="btn_open_guide">Panduan</string>
+    <string name="btn_language">Bahasa</string>
+    <string name="language_system_default">Default sistem</string>
+    <string name="status_on">ON</string>
+    <string name="status_off">OFF</string>
+
+    <string name="guide_title">Cara penggunaan</string>
+    <string name="guide_step1_title">1. Aktifkan papan ketik</string>
+    <string name="guide_step1_desc">Buka pengaturan papan ketik sistem lalu aktifkan Doodle Keyboard.</string>
+    <string name="guide_step1_action">Buka pengaturan keyboard</string>
+    <string name="guide_status_enabled">Aktif</string>
+    <string name="guide_status_disabled">Belum aktif</string>
+    <string name="guide_step2_title">2. Ganti ke Doodle Keyboard</string>
+    <string name="guide_step2_desc">Saat mengetik di aplikasi chat, ketuk ikon keyboard atau bola dunia di sudut bawah untuk memilih Doodle Keyboard.</string>
+    <string name="guide_step2_action">Coba pemilih keyboard</string>
+    <string name="guide_step3_title">3. Gambar &amp; kirim stiker</string>
+    <string name="guide_step3_desc">Gambar bebas, atur warna/ukuran atau penghapus, lalu ketuk Kirim. Jika aplikasi tidak mendukung stiker langsung, stiker disalin ke clipboard agar mudah ditempel. Atur gaya pena, grid, dan garis tepi di Pengaturan.</string>
+    <string name="guide_step3_action">Buka Pengaturan</string>
+    <string name="guide_privacy_title">100% Offline &amp; Privat</string>
+    <string name="guide_privacy_desc">Doodle Keyboard tidak meminta izin Internet, tanpa iklan, dan tidak mengumpulkan ketikan maupun gambar Anda.</string>
+
+    <string name="settings_title">Pengaturan</string>
+    <string name="settings_pen_style_title">Gaya pena</string>
+    <string name="settings_show_grid">Latar kotak-kotak</string>
+    <string name="settings_sticker_outline">Garis tepi</string>
+    <string name="settings_outline_color">Warna garis tepi</string>
+    <string name="settings_preview_title">Pratinjau</string>
+
+    <string name="toast_unsupported_field">Aplikasi ini tidak mendukung stiker langsung. Disalin ke clipboard.</string>
+
+    <string name="settings_test_title">Coba papan ketik</string>
+    <string name="btn_test_back">Kembali</string>
+    <string name="btn_eraser">Penghapus</string>
+    <string name="clear_undo_label">Dihapus · Urungkan</string>
+</resources>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Doodle Keyboard</string>
+    <string name="ime_name">Doodle Keyboard</string>
+    <string name="btn_back_keyboard">Kembali ke papan kekunci biasa</string>
+    <string name="btn_bg_color">Warna latar kanvas</string>
+    <string name="btn_pen_color">Warna pen</string>
+    <string name="btn_brush_size">Saiz berus</string>
+    <string name="btn_undo">Buat asal</string>
+    <string name="btn_redo">Buat semula</string>
+    <string name="btn_clear">Padam semua</string>
+    <string name="btn_send">Hantar pelekat</string>
+    <string name="btn_send_short">HANTAR</string>
+
+    <string name="setup_title">Doodle Keyboard</string>
+    <string name="btn_enable_keyboard">Aktifkan</string>
+    <string name="btn_keyboard_enabled">Diaktifkan</string>
+    <string name="btn_open_settings">Tetapan</string>
+    <string name="btn_open_guide">Panduan</string>
+    <string name="btn_language">Bahasa</string>
+    <string name="language_system_default">Lalai sistem</string>
+    <string name="status_on">ON</string>
+    <string name="status_off">OFF</string>
+
+    <string name="guide_title">Cara guna</string>
+    <string name="guide_step1_title">1. Aktifkan papan kekunci</string>
+    <string name="guide_step1_desc">Buka tetapan papan kekunci sistem dan hidupkan Doodle Keyboard.</string>
+    <string name="guide_step1_action">Buka tetapan papan kekunci</string>
+    <string name="guide_status_enabled">Diaktifkan</string>
+    <string name="guide_status_disabled">Belum aktif</string>
+    <string name="guide_step2_title">2. Tukar ke Doodle Keyboard</string>
+    <string name="guide_step2_desc">Semasa berbual, ketik ikon papan kekunci atau glob di penjuru bawah untuk memilih Doodle Keyboard.</string>
+    <string name="guide_step2_action">Cuba pemilih papan kekunci</string>
+    <string name="guide_step3_title">3. Lukis &amp; hantar pelekat</string>
+    <string name="guide_step3_desc">Lukis bebas, laras warna/saiz atau pemadam, kemudian tekan Hantar. Jika aplikasi tidak menyokong pelekat terus, ia akan disalin ke papan keratan untuk ditampal. Sesuaikan gaya pen, grid, dan bingkai dalam Tetapan.</string>
+    <string name="guide_step3_action">Buka Tetapan</string>
+    <string name="guide_privacy_title">100% Luar Talian &amp; Peribadi</string>
+    <string name="guide_privacy_desc">Doodle Keyboard tidak meminta kebenaran Internet, tiada iklan, dan tidak mengumpul teks atau lukisan anda.</string>
+
+    <string name="settings_title">Tetapan</string>
+    <string name="settings_pen_style_title">Gaya pen</string>
+    <string name="settings_show_grid">Latar grid</string>
+    <string name="settings_sticker_outline">Bingkai luar</string>
+    <string name="settings_outline_color">Warna bingkai</string>
+    <string name="settings_preview_title">Pratonton</string>
+
+    <string name="toast_unsupported_field">Aplikasi ini tidak menyokong pelekat terus. Disalin ke papan keratan.</string>
+
+    <string name="settings_test_title">Uji papan kekunci</string>
+    <string name="btn_test_back">Kembali</string>
+    <string name="btn_eraser">Pemadam</string>
+    <string name="clear_undo_label">Dipadam · Buat asal</string>
+</resources>

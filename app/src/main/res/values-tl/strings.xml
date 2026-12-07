@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Doodle Keyboard</string>
+    <string name="ime_name">Doodle Keyboard</string>
+    <string name="btn_back_keyboard">Bumalik sa karaniwang keyboard</string>
+    <string name="btn_bg_color">Kulay ng canvas</string>
+    <string name="btn_pen_color">Kulay ng panulat</string>
+    <string name="btn_brush_size">Laki ng brush</string>
+    <string name="btn_undo">I-undo</string>
+    <string name="btn_redo">I-redo</string>
+    <string name="btn_clear">Burahin lahat</string>
+    <string name="btn_send">Ipadala ang sticker</string>
+    <string name="btn_send_short">IPADALA</string>
+
+    <string name="setup_title">Doodle Keyboard</string>
+    <string name="btn_enable_keyboard">I-enable</string>
+    <string name="btn_keyboard_enabled">Naka-enable</string>
+    <string name="btn_open_settings">Mga Setting</string>
+    <string name="btn_open_guide">Gabay</string>
+    <string name="btn_language">Wika</string>
+    <string name="language_system_default">Default ng system</string>
+    <string name="status_on">ON</string>
+    <string name="status_off">OFF</string>
+
+    <string name="guide_title">Paano gamitin</string>
+    <string name="guide_step1_title">1. I-enable ang keyboard</string>
+    <string name="guide_step1_desc">Buksan ang mga setting ng keyboard ng system at i-on ang Doodle Keyboard.</string>
+    <string name="guide_step1_action">Buksan ang keyboard settings</string>
+    <string name="guide_status_enabled">Naka-enable</string>
+    <string name="guide_status_disabled">Hindi pa naka-on</string>
+    <string name="guide_step2_title">2. Lumipat sa Doodle Keyboard</string>
+    <string name="guide_step2_desc">Habang nakikipag-chat, i-tap ang icon ng keyboard o globo sa ibaba upang piliin ang Doodle Keyboard.</string>
+    <string name="guide_step2_action">Subukan ang tagapili</string>
+    <string name="guide_step3_title">3. Gumuhit &amp; magpadala ng sticker</string>
+    <string name="guide_step3_desc">Gumuhit nang malaya, ayusin ang kulay/laki o pambura, at pindutin ang Ipadala. Kung hindi sinusuportahan ng chat app ang direktang sticker, makokopya ito sa clipboard para madaling i-paste. I-customize ang panulat, grid, at outline sa Mga Setting.</string>
+    <string name="guide_step3_action">Buksan ang Mga Setting</string>
+    <string name="guide_privacy_title">100% Offline &amp; Pribado</string>
+    <string name="guide_privacy_desc">Hindi humihingi ng Internet permission ang Doodle Keyboard, walang mga ad, at hindi nangongolekta ng anumang type o guhit.</string>
+
+    <string name="settings_title">Mga Setting</string>
+    <string name="settings_pen_style_title">Istilo ng panulat</string>
+    <string name="settings_show_grid">Grid na background</string>
+    <string name="settings_sticker_outline">Balangkas</string>
+    <string name="settings_outline_color">Kulay ng balangkas</string>
+    <string name="settings_preview_title">Preview</string>
+
+    <string name="toast_unsupported_field">Hindi sinusuportahan ng app na ito ang direktang sticker. Nakopya sa clipboard.</string>
+
+    <string name="settings_test_title">Subukan ang keyboard</string>
+    <string name="btn_test_back">Bumalik</string>
+    <string name="btn_eraser">Pambura</string>
+    <string name="clear_undo_label">Nabura · I-undo</string>
+</resources>

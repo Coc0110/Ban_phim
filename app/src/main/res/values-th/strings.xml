@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Doodle Keyboard</string>
+    <string name="ime_name">Doodle Keyboard</string>
+    <string name="btn_back_keyboard">กลับไปแป้นพิมพ์ปกติ</string>
+    <string name="btn_bg_color">สีพื้นหลังกระดานวาด</string>
+    <string name="btn_pen_color">สีปากกา</string>
+    <string name="btn_brush_size">ขนาดเส้น</string>
+    <string name="btn_undo">เลิกทำ</string>
+    <string name="btn_redo">ทำซ้ำ</string>
+    <string name="btn_clear">ล้างทั้งหมด</string>
+    <string name="btn_send">ส่งสติกเกอร์</string>
+    <string name="btn_send_short">ส่ง</string>
+
+    <string name="setup_title">Doodle Keyboard</string>
+    <string name="btn_enable_keyboard">เปิดใช้</string>
+    <string name="btn_keyboard_enabled">เปิดแล้ว</string>
+    <string name="btn_open_settings">ตั้งค่า</string>
+    <string name="btn_open_guide">วิธีใช้</string>
+    <string name="btn_language">ภาษา</string>
+    <string name="language_system_default">ค่าเริ่มต้นของระบบ</string>
+    <string name="status_on">ON</string>
+    <string name="status_off">OFF</string>
+
+    <string name="guide_title">วิธีใช้งาน</string>
+    <string name="guide_step1_title">1. เปิดใช้งานแป้นพิมพ์</string>
+    <string name="guide_step1_desc">เปิดการตั้งค่าแป้นพิมพ์ของระบบแล้วเปิดสวิตช์ Doodle Keyboard</string>
+    <string name="guide_step1_action">เปิดการตั้งค่าแป้นพิมพ์</string>
+    <string name="guide_status_enabled">เปิดแล้ว</string>
+    <string name="guide_status_disabled">ยังไม่เปิด</string>
+    <string name="guide_step2_title">2. สลับมาใช้ Doodle Keyboard</string>
+    <string name="guide_step2_desc">ขณะแชต ให้แตะไอคอนแป้นพิมพ์หรือรูปโลกที่มุมล่างเพื่อเลือก Doodle Keyboard</string>
+    <string name="guide_step2_action">ลองเลือกแป้นพิมพ์</string>
+    <string name="guide_step3_title">3. วาดและส่งสติกเกอร์</string>
+    <string name="guide_step3_desc">วาดอิสระ ปรับสี/ขนาดเส้นหรือยางลบ แล้วกดส่ง หากแอปแชตไม่รองรับการส่งตรง ระบบจะคัดลอกสติกเกอร์ไปยังคลิปบอร์ดให้วางได้ทันที ปรับหัวปากกา เส้นตาราง และขอบได้ที่ตั้งค่า</string>
+    <string name="guide_step3_action">เปิดการตั้งค่า</string>
+    <string name="guide_privacy_title">ออฟไลน์ 100% และเป็นส่วนตัว</string>
+    <string name="guide_privacy_desc">Doodle Keyboard ไม่ขอสิทธิ์อินเทอร์เน็ต ไม่มีโฆษณา และไม่เก็บข้อมูลการพิมพ์หรือภาพวาดของคุณ</string>
+
+    <string name="settings_title">ตั้งค่า</string>
+    <string name="settings_pen_style_title">หัวปากกา</string>
+    <string name="settings_show_grid">พื้นหลังตาราง</string>
+    <string name="settings_sticker_outline">เส้นขอบ</string>
+    <string name="settings_outline_color">สีเส้นขอบ</string>
+    <string name="settings_preview_title">ตัวอย่าง</string>
+
+    <string name="toast_unsupported_field">แอปนี้ไม่รองรับสติกเกอร์โดยตรง คัดลอกไปยังคลิปบอร์ดแล้ว</string>
+
+    <string name="settings_test_title">ทดสอบแป้นพิมพ์</string>
+    <string name="btn_test_back">กลับ</string>
+    <string name="btn_eraser">ยางลบ</string>
+    <string name="clear_undo_label">ล้างแล้ว · เลิกทำ</string>
+</resources>

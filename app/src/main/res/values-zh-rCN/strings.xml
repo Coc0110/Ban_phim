@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Doodle Keyboard</string>
+    <string name="ime_name">Doodle Keyboard</string>
+    <string name="btn_back_keyboard">返回普通键盘</string>
+    <string name="btn_bg_color">画布背景色</string>
+    <string name="btn_pen_color">画笔颜色</string>
+    <string name="btn_brush_size">画笔粗细</string>
+    <string name="btn_undo">撤销</string>
+    <string name="btn_redo">重做</string>
+    <string name="btn_clear">清空</string>
+    <string name="btn_send">发送贴纸</string>
+    <string name="btn_send_short">发送</string>
+
+    <string name="setup_title">Doodle Keyboard</string>
+    <string name="btn_enable_keyboard">启用</string>
+    <string name="btn_keyboard_enabled">已启用</string>
+    <string name="btn_open_settings">设置</string>
+    <string name="btn_open_guide">指南</string>
+    <string name="btn_language">语言</string>
+    <string name="language_system_default">跟随系统</string>
+    <string name="status_on">ON</string>
+    <string name="status_off">OFF</string>
+
+    <string name="guide_title">使用指南</string>
+    <string name="guide_step1_title">1. 启用键盘</string>
+    <string name="guide_step1_desc">打开系统键盘设置并开启 Doodle Keyboard。</string>
+    <string name="guide_step1_action">打开键盘设置</string>
+    <string name="guide_status_enabled">已启用</string>
+    <string name="guide_status_disabled">未启用</string>
+    <string name="guide_step2_title">2. 切换到 Doodle Keyboard</string>
+    <string name="guide_step2_desc">聊天时点击底部键盘或地球图标，选择 Doodle Keyboard。</string>
+    <string name="guide_step2_action">尝试切换键盘</string>
+    <string name="guide_step3_title">3. 手绘并发送贴纸</string>
+    <string name="guide_step3_desc">自由绘制，调整颜色、粗细或橡皮擦后点击发送。若聊天应用不支持直发图片，贴纸会复制到剪贴板方便粘贴。可在设置中调整笔触、网格与描边。</string>
+    <string name="guide_step3_action">打开设置</string>
+    <string name="guide_privacy_title">100% 离线与隐私安全</string>
+    <string name="guide_privacy_desc">不申请网络权限、无广告，也不会收集您的任何输入或画作。</string>
+
+    <string name="settings_title">设置</string>
+    <string name="settings_pen_style_title">笔触样式</string>
+    <string name="settings_show_grid">网格背景</string>
+    <string name="settings_sticker_outline">贴纸描边</string>
+    <string name="settings_outline_color">描边颜色</string>
+    <string name="settings_preview_title">预览</string>
+
+    <string name="toast_unsupported_field">此应用不支持直接发送贴纸，已复制到剪贴板。</string>
+
+    <string name="settings_test_title">测试键盘</string>
+    <string name="btn_test_back">返回</string>
+    <string name="btn_eraser">橡皮擦</string>
+    <string name="clear_undo_label">已清空 · 撤销</string>
+</resources>

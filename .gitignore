@@ -12,3 +12,5 @@ captures/
 keystore.properties
 *.jks
 *.keystore
+upload-keystore
+/app/release/

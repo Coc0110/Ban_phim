@@ -36,6 +36,7 @@
     <string name="guide_step3_action">設定を開く</string>
     <string name="guide_privacy_title">完全オフライン＆プライバシー保護</string>
     <string name="guide_privacy_desc">インターネット権限は不要で、広告もなく、入力内容やイラストを収集しません。</string>
+    <string name="guide_privacy_link">プライバシーポリシー</string>
 
     <string name="settings_title">設定</string>
     <string name="settings_pen_style_title">ペンの種類</string>

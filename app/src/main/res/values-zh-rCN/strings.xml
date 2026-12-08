@@ -36,6 +36,7 @@
     <string name="guide_step3_action">打开设置</string>
     <string name="guide_privacy_title">100% 离线与隐私安全</string>
     <string name="guide_privacy_desc">不申请网络权限、无广告，也不会收集您的任何输入或画作。</string>
+    <string name="guide_privacy_link">隐私政策</string>
 
     <string name="settings_title">设置</string>
     <string name="settings_pen_style_title">笔触样式</string>

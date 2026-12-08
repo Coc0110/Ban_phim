@@ -36,6 +36,7 @@
     <string name="guide_step3_action">Abrir Ajustes</string>
     <string name="guide_privacy_title">100% Offline e Privado</string>
     <string name="guide_privacy_desc">O Doodle Keyboard não pede permissão de Internet, não exibe anúncios e não coleta dados nem desenhos.</string>
+    <string name="guide_privacy_link">Política de Privacidade</string>
 
     <string name="settings_title">Ajustes</string>
     <string name="settings_pen_style_title">Estilo da caneta</string>

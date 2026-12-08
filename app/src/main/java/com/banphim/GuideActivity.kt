@@ -1,6 +1,7 @@
 package com.banphim
 
 import android.content.Intent
+import android.net.Uri
 import android.os.Bundle
 import android.provider.Settings
 import android.view.View
@@ -34,6 +35,12 @@ class GuideActivity : AppCompatActivity() {
         findViewById<Button>(R.id.btnGuideOpenSettings).setOnClickListener {
             startActivity(Intent(this, SettingsActivity::class.java))
         }
+
+        findViewById<View>(R.id.btnGuidePrivacyPolicy).setOnClickListener {
+            runCatching {
+                startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(PRIVACY_POLICY_URL)))
+            }
+        }
     }
 
     override fun onResume() {
@@ -55,5 +62,9 @@ class GuideActivity : AppCompatActivity() {
         step1Status.setBackgroundResource(if (isEnabled) R.drawable.badge_done else R.drawable.badge_pending)
         val colorRes = if (isEnabled) R.color.status_done_text else R.color.status_pending_text
         step1Status.setTextColor(ContextCompat.getColor(this, colorRes))
+    }
+
+    private companion object {
+        const val PRIVACY_POLICY_URL = "https://coc0110.github.io/Ban_phim/privacy-policy.html"
     }
 }

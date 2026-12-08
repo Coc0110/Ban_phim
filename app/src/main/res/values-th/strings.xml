@@ -36,6 +36,7 @@
     <string name="guide_step3_action">เปิดการตั้งค่า</string>
     <string name="guide_privacy_title">ออฟไลน์ 100% และเป็นส่วนตัว</string>
     <string name="guide_privacy_desc">Doodle Keyboard ไม่ขอสิทธิ์อินเทอร์เน็ต ไม่มีโฆษณา และไม่เก็บข้อมูลการพิมพ์หรือภาพวาดของคุณ</string>
+    <string name="guide_privacy_link">นโยบายความเป็นส่วนตัว</string>
 
     <string name="settings_title">ตั้งค่า</string>
     <string name="settings_pen_style_title">หัวปากกา</string>

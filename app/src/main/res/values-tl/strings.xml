@@ -36,6 +36,7 @@
     <string name="guide_step3_action">Buksan ang Mga Setting</string>
     <string name="guide_privacy_title">100% Offline &amp; Pribado</string>
     <string name="guide_privacy_desc">Hindi humihingi ng Internet permission ang Doodle Keyboard, walang mga ad, at hindi nangongolekta ng anumang type o guhit.</string>
+    <string name="guide_privacy_link">Patakaran sa Privacy</string>
 
     <string name="settings_title">Mga Setting</string>
     <string name="settings_pen_style_title">Istilo ng panulat</string>

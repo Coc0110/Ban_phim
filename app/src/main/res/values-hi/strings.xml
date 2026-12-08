@@ -36,6 +36,7 @@
     <string name="guide_step3_action">सेटिंग्स खोलें</string>
     <string name="guide_privacy_title">100% ऑफ़लाइन और सुरक्षित</string>
     <string name="guide_privacy_desc">Doodle Keyboard इंटरनेट अनुमति नहीं मांगता, कोई विज्ञापन नहीं दिखाता और कोई डेटा संग्रह नहीं करता।</string>
+    <string name="guide_privacy_link">गोपनीयता नीति</string>
 
     <string name="settings_title">सेटिंग्स</string>
     <string name="settings_pen_style_title">पेन स्टाइल</string>

@@ -36,6 +36,7 @@
     <string name="guide_step3_action">설정 열기</string>
     <string name="guide_privacy_title">100% 오프라인 &amp; 개인정보 보호</string>
     <string name="guide_privacy_desc">인터넷 권한을 요구하지 않으며, 광고 없이 입력 내용이나 그림을 전혀 수집하지 않습니다.</string>
+    <string name="guide_privacy_link">개인정보 처리방침</string>
 
     <string name="settings_title">설정</string>
     <string name="settings_pen_style_title">펜 스타일</string>

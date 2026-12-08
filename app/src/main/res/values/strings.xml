@@ -36,6 +36,7 @@
     <string name="guide_step3_action">Open Settings</string>
     <string name="guide_privacy_title">100% Offline &amp; Private</string>
     <string name="guide_privacy_desc">Doodle Keyboard requests no Internet permission, shows no ads, and collects zero keystrokes or drawings.</string>
+    <string name="guide_privacy_link">Privacy Policy</string>
 
     <string name="settings_title">Settings</string>
     <string name="settings_pen_style_title">Pen style</string>

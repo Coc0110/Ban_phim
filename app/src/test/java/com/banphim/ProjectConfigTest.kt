@@ -8,7 +8,7 @@ class ProjectConfigTest {
     fun `package and provider constants match spec`() {
         assertEquals("com.cocghe.doodlekeyboard", BuildConfig.APPLICATION_ID)
         assertEquals("com.cocghe.doodlekeyboard.fileprovider", BuildConfig.APPLICATION_ID + ".fileprovider")
-        assertEquals(2, BuildConfig.VERSION_CODE)
-        assertEquals("1.0.0", BuildConfig.VERSION_NAME)
+        assertEquals(3, BuildConfig.VERSION_CODE)
+        assertEquals("1.0.1", BuildConfig.VERSION_NAME)
     }
 }

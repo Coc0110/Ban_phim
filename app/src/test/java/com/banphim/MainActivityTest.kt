@@ -151,4 +151,17 @@ class MainActivityTest {
         assertEquals(Color.parseColor("#141518"), paper.paperColor)
         assertTrue(Color.red(paper.gridLineColor) > 200 && Color.green(paper.gridLineColor) > 180)
     }
+
+    @Test
+    @Config(qualifiers = "night")
+    fun `guide button keeps high-contrast white label on vibrant pill in dark mode`() {
+        val activity = Robolectric.buildActivity(MainActivity::class.java).setup().get()
+        val btnGuide = activity.findViewById<android.view.ViewGroup>(R.id.btnOpenGuide)
+        val label = (0 until btnGuide.childCount)
+            .map { btnGuide.getChildAt(it) }
+            .filterIsInstance<android.widget.TextView>()
+            .single()
+        assertEquals(Color.WHITE, label.currentTextColor)
+        assertTrue(btnGuide.background is android.graphics.drawable.GradientDrawable)
+    }
 }

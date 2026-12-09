@@ -34,6 +34,7 @@
     <string name="guide_step3_title">3. 手绘并发送贴纸</string>
     <string name="guide_step3_desc">自由绘制，调整颜色、粗细或橡皮擦后点击发送。若聊天应用不支持直发图片，贴纸会复制到剪贴板方便粘贴。可在设置中调整笔触、网格与描边。</string>
     <string name="guide_step3_action">打开设置</string>
+    <string name="guide_back_keyboard_hint">要随时返回常用键盘，请点击左下角的键盘图标（或长按以选择其他键盘）。</string>
     <string name="guide_privacy_title">100% 离线与隐私安全</string>
     <string name="guide_privacy_desc">不申请网络权限、无广告，也不会收集您的任何输入或画作。</string>
     <string name="guide_privacy_link">隐私政策</string>

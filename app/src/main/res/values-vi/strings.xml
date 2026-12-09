@@ -34,6 +34,7 @@
     <string name="guide_step3_title">3. Vẽ &amp; gửi nhãn dán</string>
     <string name="guide_step3_desc">Vẽ tự do, chỉnh màu sắc/cỡ nét hoặc tẩy, rồi bấm nút Gửi. Nếu ứng dụng chat không hỗ trợ chèn ảnh trực tiếp, nhãn dán sẽ được sao chép vào bộ nhớ tạm để bạn dán nhanh. Bạn có thể tùy chỉnh kiểu bút, nền ô lưới và viền trong Cài đặt.</string>
     <string name="guide_step3_action">Mở Cài đặt</string>
+    <string name="guide_back_keyboard_hint">Để quay lại bàn phím thường bất cứ lúc nào, hãy chạm biểu tượng bàn phím ở góc dưới bên trái (hoặc nhấn giữ để chọn bàn phím khác).</string>
     <string name="guide_privacy_title">100% Offline &amp; Riêng tư</string>
     <string name="guide_privacy_desc">Doodle Keyboard không xin quyền Internet, không quảng cáo và không thu thập nội dung gõ hay nét vẽ của bạn.</string>
     <string name="guide_privacy_link">Chính sách quyền riêng tư</string>

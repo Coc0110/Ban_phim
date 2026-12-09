@@ -34,6 +34,7 @@
     <string name="guide_step3_title">3. 描いてステッカーを送る</string>
     <string name="guide_step3_desc">自由に描いて色・太さ・消しゴムを調整し、送信をタップします。直接貼り付け非対応のアプリではクリップボードにコピーされます。設定でペン種別・方眼・縁取りを変更できます。</string>
     <string name="guide_step3_action">設定を開く</string>
+    <string name="guide_back_keyboard_hint">いつでも通常のキーボードに戻るには、左下のキーボードアイコンをタップします（長押しで別のキーボードも選べます）。</string>
     <string name="guide_privacy_title">完全オフライン＆プライバシー保護</string>
     <string name="guide_privacy_desc">インターネット権限は不要で、広告もなく、入力内容やイラストを収集しません。</string>
     <string name="guide_privacy_link">プライバシーポリシー</string>

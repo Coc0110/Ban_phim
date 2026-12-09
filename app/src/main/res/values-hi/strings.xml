@@ -34,6 +34,7 @@
     <string name="guide_step3_title">3. ड्रॉ करें और स्टिकर भेजें</string>
     <string name="guide_step3_desc">आसानी से ड्रॉ करें, रंग/मोटाई या इरेज़र चुनें और भेजें दबाएं। यदि कोई ऐप सीधे स्टिकर सपोर्ट नहीं करता, तो यह क्लिपबोर्ड पर कॉपी हो जाता है। सेटिंग्स में पेन स्टाइल, ग्रिड और आउटलाइन बदलें।</string>
     <string name="guide_step3_action">सेटिंग्स खोलें</string>
+    <string name="guide_back_keyboard_hint">किसी भी समय अपने सामान्य कीबोर्ड पर वापस जाने के लिए, नीचे बाईं ओर कीबोर्ड आइकन पर टैप करें (या दूसरा कीबोर्ड चुनने के लिए इसे दबाकर रखें)।</string>
     <string name="guide_privacy_title">100% ऑफ़लाइन और सुरक्षित</string>
     <string name="guide_privacy_desc">Doodle Keyboard इंटरनेट अनुमति नहीं मांगता, कोई विज्ञापन नहीं दिखाता और कोई डेटा संग्रह नहीं करता।</string>
     <string name="guide_privacy_link">गोपनीयता नीति</string>

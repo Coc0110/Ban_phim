@@ -34,6 +34,7 @@
     <string name="guide_step3_title">3. 그리고 스티커 보내기</string>
     <string name="guide_step3_desc">자유롭게 그린 뒤 색상·굵기·지우개를 조절하고 전송을 누르세요. 직접 입력을 지원하지 않는 앱에서는 클립보드로 복사되어 바로 붙여넣을 수 있습니다. 설정에서 펜 스타일, 모눈 배경, 테두리를 바꿀 수 있습니다.</string>
     <string name="guide_step3_action">설정 열기</string>
+    <string name="guide_back_keyboard_hint">언제든 기본 키보드로 돌아가려면 왼쪽 아래의 키보드 아이콘을 탭하세요(길게 누르면 다른 키보드를 선택할 수 있습니다).</string>
     <string name="guide_privacy_title">100% 오프라인 &amp; 개인정보 보호</string>
     <string name="guide_privacy_desc">인터넷 권한을 요구하지 않으며, 광고 없이 입력 내용이나 그림을 전혀 수집하지 않습니다.</string>
     <string name="guide_privacy_link">개인정보 처리방침</string>

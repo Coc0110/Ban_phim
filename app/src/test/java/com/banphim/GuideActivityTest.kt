@@ -32,6 +32,7 @@ class GuideActivityTest {
         assertNotNull(activity.findViewById<TextView>(R.id.guideStep1Status))
         assertNotNull(activity.findViewById<Button>(R.id.btnGuideEnableKeyboard))
         assertNotNull(activity.findViewById<ImageView>(R.id.imgGuideSwitchKeyboard))
+        assertNotNull(activity.findViewById<ImageView>(R.id.imgGuideBackKeyboard))
         assertNotNull(activity.findViewById<Button>(R.id.btnGuideSwitchKeyboard))
         assertNotNull(activity.findViewById<Button>(R.id.btnGuideOpenSettings))
 

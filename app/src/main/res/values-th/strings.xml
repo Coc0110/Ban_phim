@@ -34,6 +34,7 @@
     <string name="guide_step3_title">3. วาดและส่งสติกเกอร์</string>
     <string name="guide_step3_desc">วาดอิสระ ปรับสี/ขนาดเส้นหรือยางลบ แล้วกดส่ง หากแอปแชตไม่รองรับการส่งตรง ระบบจะคัดลอกสติกเกอร์ไปยังคลิปบอร์ดให้วางได้ทันที ปรับหัวปากกา เส้นตาราง และขอบได้ที่ตั้งค่า</string>
     <string name="guide_step3_action">เปิดการตั้งค่า</string>
+    <string name="guide_back_keyboard_hint">หากต้องการกลับไปยังแป้นพิมพ์ปกติเมื่อใดก็ได้ ให้แตะไอคอนแป้นพิมพ์ที่มุมล่างซ้าย (หรือกดค้างเพื่อเลือกแป้นพิมพ์อื่น)</string>
     <string name="guide_privacy_title">ออฟไลน์ 100% และเป็นส่วนตัว</string>
     <string name="guide_privacy_desc">Doodle Keyboard ไม่ขอสิทธิ์อินเทอร์เน็ต ไม่มีโฆษณา และไม่เก็บข้อมูลการพิมพ์หรือภาพวาดของคุณ</string>
     <string name="guide_privacy_link">นโยบายความเป็นส่วนตัว</string>

@@ -34,6 +34,7 @@
     <string name="guide_step3_title">3. Draw &amp; send stickers</string>
     <string name="guide_step3_desc">Sketch freely, adjust color, size, or eraser, then tap Send. If a chat app does not support direct stickers, the sticker is copied to your clipboard for quick pasting. Customize pen style, grid, and outline in Settings.</string>
     <string name="guide_step3_action">Open Settings</string>
+    <string name="guide_back_keyboard_hint">To return to your regular keyboard anytime, tap the keyboard icon at the bottom-left (or long-press it to pick another keyboard).</string>
     <string name="guide_privacy_title">100% Offline &amp; Private</string>
     <string name="guide_privacy_desc">Doodle Keyboard requests no Internet permission, shows no ads, and collects zero keystrokes or drawings.</string>
     <string name="guide_privacy_link">Privacy Policy</string>

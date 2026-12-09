@@ -34,6 +34,7 @@
     <string name="guide_step3_title">3. Desenhe e envie figurinhas</string>
     <string name="guide_step3_desc">Desenhe livremente, ajuste cor, espessura ou borracha e toque em Enviar. Se o app não aceitar envio direto, a figurinha vai para a área de transferência para colar rápido. Personalize o traço, grade e contorno em Ajustes.</string>
     <string name="guide_step3_action">Abrir Ajustes</string>
+    <string name="guide_back_keyboard_hint">Para voltar ao seu teclado normal a qualquer momento, toque no ícone de teclado no canto inferior esquerdo (ou mantenha pressionado para escolher outro teclado).</string>
     <string name="guide_privacy_title">100% Offline e Privado</string>
     <string name="guide_privacy_desc">O Doodle Keyboard não pede permissão de Internet, não exibe anúncios e não coleta dados nem desenhos.</string>
     <string name="guide_privacy_link">Política de Privacidade</string>

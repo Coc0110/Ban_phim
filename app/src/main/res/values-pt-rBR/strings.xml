@@ -44,6 +44,8 @@
     <string name="settings_show_grid">Fundo quadriculado</string>
     <string name="settings_sticker_outline">Contorno</string>
     <string name="settings_outline_color">Cor do contorno</string>
+    <string name="settings_send_with_bg">Incluir cor de fundo</string>
+    <string name="settings_transparent_tip">Aviso: O fundo transparente funciona apenas em conversas individuais no Messenger (não em grupos).</string>
     <string name="settings_preview_title">Pré-visualização</string>
 
     <string name="toast_unsupported_field">Este app não aceita figurinhas diretas. Copiado para a área de transferência.</string>

@@ -44,6 +44,8 @@
     <string name="settings_show_grid">모눈 배경</string>
     <string name="settings_sticker_outline">테두리</string>
     <string name="settings_outline_color">테두리 색상</string>
+    <string name="settings_send_with_bg">배경색 포함하여 전송</string>
+    <string name="settings_transparent_tip">참고: 투명 배경은 Messenger 1:1 채팅에서만 적용됩니다(그룹 채팅 제외).</string>
     <string name="settings_preview_title">미리보기</string>
 
     <string name="toast_unsupported_field">이 앱은 직접 스티커 전송을 지원하지 않아 클립보드에 복사했습니다.</string>

@@ -44,6 +44,8 @@
     <string name="settings_show_grid">Latar kotak-kotak</string>
     <string name="settings_sticker_outline">Garis tepi</string>
     <string name="settings_outline_color">Warna garis tepi</string>
+    <string name="settings_send_with_bg">Sertakan warna latar</string>
+    <string name="settings_transparent_tip">Catatan: Latar transparan hanya berfungsi di obrolan Messenger 1 lawan 1 (tidak berlaku untuk obrolan grup).</string>
     <string name="settings_preview_title">Pratinjau</string>
 
     <string name="toast_unsupported_field">Aplikasi ini tidak mendukung stiker langsung. Disalin ke clipboard.</string>

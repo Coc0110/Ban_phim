@@ -13,6 +13,7 @@ import android.view.ViewGroup
 import android.view.animation.AccelerateInterpolator
 import android.view.animation.DecelerateInterpolator
 import android.widget.ImageView
+import android.widget.TextView
 import androidx.activity.OnBackPressedCallback
 import androidx.appcompat.app.AppCompatActivity
 import androidx.appcompat.widget.SwitchCompat
@@ -52,7 +53,18 @@ class SettingsActivity : AppCompatActivity() {
         // ---- Ban phim thu: dung chung giao dien + chuc nang voi ban phim that ----
         val keyboardRoot = findViewById<View>(R.id.keyboardRoot)
         val drawingView = findViewById<DrawingView>(R.id.drawingView)
-        val panel = KeyboardPanelController(keyboardRoot, prefs) {
+        lateinit var switchSendWithBg: SwitchCompat
+        lateinit var tvTransparentTip: TextView
+        val panel = KeyboardPanelController(
+            root = keyboardRoot,
+            prefs = prefs,
+            onSendBackgroundChanged = { includeBg ->
+                if (switchSendWithBg.isChecked != includeBg) {
+                    switchSendWithBg.isChecked = includeBg
+                }
+                tvTransparentTip.visibility = if (includeBg) View.GONE else View.VISIBLE
+            }
+        ) {
             showTestSticker(prefs, drawingView)
         }
 
@@ -127,6 +139,18 @@ class SettingsActivity : AppCompatActivity() {
             updateOutlineChip(color)
         }
 
+        // ---- Gui kem mau nen ----
+        switchSendWithBg = findViewById(R.id.switchSendWithBg)
+        tvTransparentTip = findViewById(R.id.tvTransparentTip)
+        val includeBgDefault = prefs.getBoolean(KeyboardPanelController.PREF_SEND_WITH_BACKGROUND, false)
+        switchSendWithBg.isChecked = includeBgDefault
+        tvTransparentTip.visibility = if (includeBgDefault) View.GONE else View.VISIBLE
+        switchSendWithBg.setOnCheckedChangeListener { _, isChecked ->
+            prefs.edit().putBoolean(KeyboardPanelController.PREF_SEND_WITH_BACKGROUND, isChecked).apply()
+            tvTransparentTip.visibility = if (isChecked) View.GONE else View.VISIBLE
+            panel.applyUserPreferences()
+        }
+
         noScrollZones = listOf(keyboardRoot, stripOutline)
     }
 
@@ -139,7 +163,7 @@ class SettingsActivity : AppCompatActivity() {
         if (strokes.isEmpty()) return
 
         val file = KeyboardPanelController.renderSticker(
-            this, prefs, strokes, StickerCommitter.MIME_PNG
+            this, prefs, strokes, StickerCommitter.MIME_PNG, drawingView.getCanvasColor()
         ) ?: return
         val bitmap = BitmapFactory.decodeFile(file.absolutePath) ?: return
 

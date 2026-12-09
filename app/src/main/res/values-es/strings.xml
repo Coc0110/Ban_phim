@@ -44,6 +44,8 @@
     <string name="settings_show_grid">Fondo de cuadrícula</string>
     <string name="settings_sticker_outline">Contorno</string>
     <string name="settings_outline_color">Color del contorno</string>
+    <string name="settings_send_with_bg">Incluir color de fondo</string>
+    <string name="settings_transparent_tip">Nota: El fondo transparente solo funciona en chats individuales de Messenger (no en grupos).</string>
     <string name="settings_preview_title">Vista previa</string>
 
     <string name="toast_unsupported_field">Esta app no admite stickers directos. Copiado al portapapeles.</string>

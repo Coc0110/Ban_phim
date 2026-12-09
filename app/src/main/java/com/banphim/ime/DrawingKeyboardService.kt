@@ -62,7 +62,9 @@ class DrawingKeyboardService : InputMethodService() {
 
         val mimeType = StickerCommitter.preferredMimeType(currentInputEditorInfo)
         val renderMime = mimeType ?: StickerCommitter.MIME_WEBP
-        val file = KeyboardPanelController.renderSticker(this, prefs, strokes, renderMime) ?: return
+        val file = KeyboardPanelController.renderSticker(
+            this, prefs, strokes, renderMime, drawingView.getCanvasColor()
+        ) ?: return
         val authority = "${BuildConfig.APPLICATION_ID}.fileprovider"
         val contentUri = runCatching {
             FileProvider.getUriForFile(applicationContext, authority, file)

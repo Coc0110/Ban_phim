@@ -44,6 +44,8 @@
     <string name="settings_show_grid">Nền ô lưới</string>
     <string name="settings_sticker_outline">Viền</string>
     <string name="settings_outline_color">Màu viền</string>
+    <string name="settings_send_with_bg">Gửi kèm màu nền</string>
+    <string name="settings_transparent_tip">Lưu ý: chỉ có thể tách nền khi chat Messenger lẻ (không áp dụng với nhóm chat).</string>
     <string name="settings_preview_title">Mẫu xem trước</string>
 
     <string name="toast_unsupported_field">Ứng dụng này không hỗ trợ nhận nhãn dán trực tiếp. Đã sao chép vào bộ nhớ tạm.</string>

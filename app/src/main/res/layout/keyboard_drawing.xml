@@ -113,7 +113,7 @@
             android:layout_width="match_parent"
             android:layout_height="match_parent" />
 
-        <!-- Top-left inside canvas: Background color button & vertical slider -->
+        <!-- Top-left inside canvas: Background color button, quick background-send toggle & vertical slider -->
         <View
             android:id="@+id/btnBgColor"
             android:layout_width="30dp"
@@ -122,6 +122,19 @@
             android:layout_margin="10dp"
             android:background="@drawable/circle_swatch_bg"
             android:contentDescription="@string/btn_bg_color" />
+
+        <ImageButton
+            android:id="@+id/btnToggleSendBg"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_gravity="top|start"
+            android:layout_marginStart="48dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/circle_swatch_bg"
+            android:contentDescription="@string/settings_send_with_bg"
+            android:padding="6dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_bg_transparent" />
 
         <com.banphim.drawing.ColorStripView
             android:id="@+id/stripBgColor"

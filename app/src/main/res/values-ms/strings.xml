@@ -44,6 +44,8 @@
     <string name="settings_show_grid">Latar grid</string>
     <string name="settings_sticker_outline">Bingkai luar</string>
     <string name="settings_outline_color">Warna bingkai</string>
+    <string name="settings_send_with_bg">Sertakan warna latar</string>
+    <string name="settings_transparent_tip">Nota: Latar lutsinar hanya berfungsi dalam sembang Messenger 1-dengan-1 (bukan dalam sembang kumpulan).</string>
     <string name="settings_preview_title">Pratonton</string>
 
     <string name="toast_unsupported_field">Aplikasi ini tidak menyokong pelekat terus. Disalin ke papan keratan.</string>

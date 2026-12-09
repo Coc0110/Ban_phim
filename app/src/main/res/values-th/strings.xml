@@ -44,6 +44,8 @@
     <string name="settings_show_grid">พื้นหลังตาราง</string>
     <string name="settings_sticker_outline">เส้นขอบ</string>
     <string name="settings_outline_color">สีเส้นขอบ</string>
+    <string name="settings_send_with_bg">ส่งพร้อมสีพื้นหลัง</string>
+    <string name="settings_transparent_tip">หมายเหตุ: พื้นหลังโปร่งใสใช้ได้เฉพาะแชท Messenger แบบ 1 ต่อ 1 เท่านั้น (ไม่รองรับแชทกลุ่ม)</string>
     <string name="settings_preview_title">ตัวอย่าง</string>
 
     <string name="toast_unsupported_field">แอปนี้ไม่รองรับสติกเกอร์โดยตรง คัดลอกไปยังคลิปบอร์ดแล้ว</string>

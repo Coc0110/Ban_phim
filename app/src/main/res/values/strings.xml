@@ -44,6 +44,8 @@
     <string name="settings_show_grid">Grid background</string>
     <string name="settings_sticker_outline">Outline</string>
     <string name="settings_outline_color">Outline color</string>
+    <string name="settings_send_with_bg">Include background color</string>
+    <string name="settings_transparent_tip">Note: Transparent background only works in 1-on-1 Messenger chats (not in group chats).</string>
     <string name="settings_preview_title">Preview</string>
 
     <string name="toast_unsupported_field">This app doesn\'t support direct stickers. Copied to clipboard.</string>

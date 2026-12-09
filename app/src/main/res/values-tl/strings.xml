@@ -44,6 +44,8 @@
     <string name="settings_show_grid">Grid na background</string>
     <string name="settings_sticker_outline">Balangkas</string>
     <string name="settings_outline_color">Kulay ng balangkas</string>
+    <string name="settings_send_with_bg">Isama ang kulay ng background</string>
+    <string name="settings_transparent_tip">Paalala: Gumagana lang ang transparent na background sa 1-on-1 Messenger chat (hindi sa mga group chat).</string>
     <string name="settings_preview_title">Preview</string>
 
     <string name="toast_unsupported_field">Hindi sinusuportahan ng app na ito ang direktang sticker. Nakopya sa clipboard.</string>

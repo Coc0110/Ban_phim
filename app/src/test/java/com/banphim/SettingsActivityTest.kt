@@ -2,9 +2,12 @@ package com.banphim
 
 import android.content.Context
 import android.view.View
+import android.widget.TextView
 import androidx.appcompat.widget.SwitchCompat
+import com.banphim.ime.KeyboardPanelController
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.Robolectric
@@ -31,5 +34,26 @@ class SettingsActivityTest {
         val activity = Robolectric.buildActivity(SettingsActivity::class.java).setup().get()
         val btnSwitch = activity.findViewById<View>(R.id.btnSwitchKeyboard)
         assertEquals(View.GONE, btnSwitch.visibility)
+    }
+
+    @Test
+    fun `send with background switch toggles tip and syncs with keyboard button`() {
+        val activity = Robolectric.buildActivity(SettingsActivity::class.java).setup().get()
+        val prefs = activity.getSharedPreferences("banphim_prefs", Context.MODE_PRIVATE)
+        val switchSendBg = activity.findViewById<SwitchCompat>(R.id.switchSendWithBg)
+        val tip = activity.findViewById<TextView>(R.id.tvTransparentTip)
+        val btnToggleSendBg = activity.findViewById<View>(R.id.btnToggleSendBg)
+
+        assertFalse(switchSendBg.isChecked)
+        assertEquals(View.VISIBLE, tip.visibility)
+
+        switchSendBg.isChecked = true
+        assertTrue(prefs.getBoolean(KeyboardPanelController.PREF_SEND_WITH_BACKGROUND, false))
+        assertEquals(View.GONE, tip.visibility)
+
+        btnToggleSendBg.performClick()
+        assertFalse(prefs.getBoolean(KeyboardPanelController.PREF_SEND_WITH_BACKGROUND, true))
+        assertFalse(switchSendBg.isChecked)
+        assertEquals(View.VISIBLE, tip.visibility)
     }
 }

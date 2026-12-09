@@ -44,6 +44,8 @@
     <string name="settings_show_grid">ग्रिड बैकग्राउंड</string>
     <string name="settings_sticker_outline">आउटलाइन</string>
     <string name="settings_outline_color">आउटलाइन रंग</string>
+    <string name="settings_send_with_bg">बैकग्राउंड रंग साथ भेजें</string>
+    <string name="settings_transparent_tip">नोट: पारदर्शी बैकग्राउंड केवल Messenger की 1-ऑन-1 चैट में काम करता है (ग्रुप चैट में नहीं)।</string>
     <string name="settings_preview_title">पूर्वावलोकन</string>
 
     <string name="toast_unsupported_field">यह ऐप सीधे स्टिकर सपोर्ट नहीं करता। क्लिपबोर्ड पर कॉपी किया गया।</string>

@@ -44,6 +44,8 @@
     <string name="settings_show_grid">方眼背景</string>
     <string name="settings_sticker_outline">縁取り</string>
     <string name="settings_outline_color">縁取りの色</string>
+    <string name="settings_send_with_bg">背景色を含めて送信</string>
+    <string name="settings_transparent_tip">注意：透過背景はMessengerの1対1チャットでのみ有効です（グループチャットには適用されません）。</string>
     <string name="settings_preview_title">プレビュー</string>
 
     <string name="toast_unsupported_field">このアプリは直接送信に非対応です。クリップボードにコピーしました。</string>

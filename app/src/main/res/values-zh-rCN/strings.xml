@@ -44,6 +44,8 @@
     <string name="settings_show_grid">网格背景</string>
     <string name="settings_sticker_outline">贴纸描边</string>
     <string name="settings_outline_color">描边颜色</string>
+    <string name="settings_send_with_bg">发送时包含背景色</string>
+    <string name="settings_transparent_tip">提示：仅在 Messenger 单聊中支持透明背景（群聊不支持）。</string>
     <string name="settings_preview_title">预览</string>
 
     <string name="toast_unsupported_field">此应用不支持直接发送贴纸，已复制到剪贴板。</string>

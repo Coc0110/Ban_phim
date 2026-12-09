@@ -25,7 +25,8 @@ object StickerRenderer {
         maxSizePx: Int = 512,
         outlineWidthPx: Float = 8f,
         paddingPx: Float = 16f,
-        outlineColor: Int = Color.WHITE
+        outlineColor: Int = Color.WHITE,
+        backgroundColor: Int? = null
     ): Bitmap? {
         // Net tay khong tao ra muc, chi xoa muc -> khong tinh vao khung cua nhan dan
         val inkStrokes = strokes.filter { !it.isEraser }
@@ -80,6 +81,9 @@ object StickerRenderer {
         // ---- Khong co net tay: ve nhu cu ----
         if (!hasEraser) {
             val bitmap = Bitmap.createBitmap(outWidth, outHeight, Bitmap.Config.ARGB_8888)
+            if (backgroundColor != null) {
+                bitmap.eraseColor(backgroundColor)
+            }
             val canvas = Canvas(bitmap)
             canvas.scale(scale, scale)
             canvas.translate(-unionBounds.left, -unionBounds.top)
@@ -164,6 +168,9 @@ object StickerRenderer {
             max(1, cropBottom - cropTop),
             Bitmap.Config.ARGB_8888
         )
+        if (backgroundColor != null) {
+            result.eraseColor(backgroundColor)
+        }
         val canvas = Canvas(result)
         canvas.translate(-cropLeft.toFloat(), -cropTop.toFloat())
         if (outlineRadius > 0f) {
@@ -229,12 +236,14 @@ object StickerRenderer {
         cacheDir: File,
         mimeType: String,
         outlineWidthPx: Float = 8f,
-        outlineColor: Int = Color.WHITE
+        outlineColor: Int = Color.WHITE,
+        backgroundColor: Int? = null
     ): File? {
         val bitmap = renderBitmap(
             strokes = strokes,
             outlineWidthPx = outlineWidthPx,
-            outlineColor = outlineColor
+            outlineColor = outlineColor,
+            backgroundColor = backgroundColor
         ) ?: return null
         val stickerDir = File(cacheDir, "stickers").apply { mkdirs() }
         stickerDir.listFiles()?.forEach { old ->

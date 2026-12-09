@@ -25,4 +25,11 @@ class SettingsActivityTest {
         assertFalse(prefs.getBoolean("show_grid", true))
         assertFalse(prefs.getBoolean("sticker_outline_enabled", true))
     }
+
+    @Test
+    fun `test keyboard hides switch-back button`() {
+        val activity = Robolectric.buildActivity(SettingsActivity::class.java).setup().get()
+        val btnSwitch = activity.findViewById<View>(R.id.btnSwitchKeyboard)
+        assertEquals(View.GONE, btnSwitch.visibility)
+    }
 }

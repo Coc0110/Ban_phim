@@ -130,4 +130,23 @@ class DrawingKeyboardServiceTest {
         assertEquals(chosenPen, drawingView2.getPenColor())
         assertEquals(chosenBg, drawingView2.getCanvasColor())
     }
+
+    @Test
+    fun `switch keyboard button is visible, collapses popups, and handles click and long click`() {
+        val service = Robolectric.buildService(DrawingKeyboardService::class.java).create().get()
+        val root = service.onCreateInputView()
+
+        val btnSwitch = root.findViewById<ImageButton>(R.id.btnSwitchKeyboard)
+        val btnBrush = root.findViewById<View>(R.id.btnBrushSize)
+        val sliderBrush = root.findViewById<BrushSizeSliderView>(R.id.sliderBrushSize)
+
+        assertEquals(View.VISIBLE, btnSwitch.visibility)
+
+        btnBrush.performClick()
+        assertEquals(View.VISIBLE, sliderBrush.visibility)
+
+        btnSwitch.performClick()
+        assertEquals(View.GONE, sliderBrush.visibility)
+        assertTrue(btnSwitch.performLongClick())
+    }
 }

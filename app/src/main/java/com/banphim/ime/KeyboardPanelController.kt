@@ -28,6 +28,8 @@ import java.io.File
 class KeyboardPanelController(
     root: View,
     private val prefs: SharedPreferences,
+    private val onSwitchKeyboard: (() -> Unit)? = null,
+    private val onSwitchKeyboardLongPress: (() -> Unit)? = null,
     private val onSend: () -> Unit
 ) {
 
@@ -43,6 +45,7 @@ class KeyboardPanelController(
     private val btnBgColor: View = root.findViewById(R.id.btnBgColor)
     private val stripPenColor: ColorStripView = root.findViewById(R.id.stripPenColor)
     private val stripBgColor: ColorStripView = root.findViewById(R.id.stripBgColor)
+    private val btnSwitchKeyboard: ImageButton = root.findViewById(R.id.btnSwitchKeyboard)
     private val btnSend: View = root.findViewById(R.id.btnSend)
 
     private val density = root.resources.displayMetrics.density
@@ -177,6 +180,21 @@ class KeyboardPanelController(
         btnClear.setOnClickListener {
             closeAllPopups()
             drawingView.clear()
+        }
+
+        if (onSwitchKeyboard != null) {
+            btnSwitchKeyboard.visibility = View.VISIBLE
+            btnSwitchKeyboard.setOnClickListener {
+                closeAllPopups()
+                onSwitchKeyboard.invoke()
+            }
+            btnSwitchKeyboard.setOnLongClickListener {
+                closeAllPopups()
+                (onSwitchKeyboardLongPress ?: onSwitchKeyboard).invoke()
+                true
+            }
+        } else {
+            btnSwitchKeyboard.visibility = View.GONE
         }
 
         btnSend.setOnClickListener {

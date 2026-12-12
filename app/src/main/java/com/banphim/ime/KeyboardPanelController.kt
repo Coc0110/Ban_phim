@@ -28,6 +28,9 @@ import java.io.File
 class KeyboardPanelController(
     root: View,
     private val prefs: SharedPreferences,
+    private val onSwitchKeyboard: (() -> Unit)? = null,
+    private val onSwitchKeyboardLongPress: (() -> Unit)? = null,
+    private val onSendBackgroundChanged: ((Boolean) -> Unit)? = null,
     private val onSend: () -> Unit
 ) {
 
@@ -41,8 +44,10 @@ class KeyboardPanelController(
     private val sliderEraserSize: BrushSizeSliderView = root.findViewById(R.id.sliderEraserSize)
     private val btnPenColor: View = root.findViewById(R.id.btnPenColor)
     private val btnBgColor: View = root.findViewById(R.id.btnBgColor)
+    private val btnToggleSendBg: ImageButton = root.findViewById(R.id.btnToggleSendBg)
     private val stripPenColor: ColorStripView = root.findViewById(R.id.stripPenColor)
     private val stripBgColor: ColorStripView = root.findViewById(R.id.stripBgColor)
+    private val btnSwitchKeyboard: ImageButton = root.findViewById(R.id.btnSwitchKeyboard)
     private val btnSend: View = root.findViewById(R.id.btnSend)
 
     private val density = root.resources.displayMetrics.density
@@ -179,6 +184,29 @@ class KeyboardPanelController(
             drawingView.clear()
         }
 
+        btnToggleSendBg.setOnClickListener {
+            closeAllPopups()
+            val newValue = !prefs.getBoolean(PREF_SEND_WITH_BACKGROUND, false)
+            prefs.edit().putBoolean(PREF_SEND_WITH_BACKGROUND, newValue).apply()
+            updateSendBgButton()
+            onSendBackgroundChanged?.invoke(newValue)
+        }
+
+        if (onSwitchKeyboard != null) {
+            btnSwitchKeyboard.visibility = View.VISIBLE
+            btnSwitchKeyboard.setOnClickListener {
+                closeAllPopups()
+                onSwitchKeyboard.invoke()
+            }
+            btnSwitchKeyboard.setOnLongClickListener {
+                closeAllPopups()
+                (onSwitchKeyboardLongPress ?: onSwitchKeyboard).invoke()
+                true
+            }
+        } else {
+            btnSwitchKeyboard.visibility = View.GONE
+        }
+
         btnSend.setOnClickListener {
             closeAllPopups()
             onSend()
@@ -246,6 +274,27 @@ class KeyboardPanelController(
         val inkColor = if (onLightCanvas) darkInk else Color.WHITE
 
         ImageViewCompat.setImageTintList(btnClear, ColorStateList.valueOf(inkColor))
+        updateSendBgButton(onLightCanvas, inkColor)
+    }
+
+    private fun updateSendBgButton() {
+        val c = drawingView.getCanvasColor()
+        val luminance = (0.299 * Color.red(c) + 0.587 * Color.green(c) + 0.114 * Color.blue(c)) / 255.0
+        val onLightCanvas = luminance >= 0.5
+        val inkColor = if (onLightCanvas) Color.parseColor("#141518") else Color.WHITE
+        updateSendBgButton(onLightCanvas, inkColor)
+    }
+
+    private fun updateSendBgButton(onLightCanvas: Boolean, inkColor: Int) {
+        val includeBg = prefs.getBoolean(PREF_SEND_WITH_BACKGROUND, false)
+        btnToggleSendBg.setImageResource(if (includeBg) R.drawable.ic_bg_filled else R.drawable.ic_bg_transparent)
+        if (includeBg) {
+            updateSwatchColor(btnToggleSendBg, Color.parseColor("#2464C5"))
+            ImageViewCompat.setImageTintList(btnToggleSendBg, ColorStateList.valueOf(Color.WHITE))
+        } else {
+            updateSwatchColor(btnToggleSendBg, if (onLightCanvas) 0x33000000 else 0x33FFFFFF)
+            ImageViewCompat.setImageTintList(btnToggleSendBg, ColorStateList.valueOf(inkColor))
+        }
     }
 
     private fun updateSwatchColor(swatch: View, color: Int) {
@@ -269,25 +318,35 @@ class KeyboardPanelController(
     }
 
     companion object {
+        const val PREF_SEND_WITH_BACKGROUND = "send_with_background"
+
         /**
-         * Ve nhan dan ra file, doc cai dat vien tu prefs. Dung chung cho ban phim that
+         * Ve nhan dan ra file, doc cai dat vien va mau nen tu prefs. Dung chung cho ban phim that
          * (gui vao o nhap) va ban phim thu (hien trong man hinh cai dat).
          */
         fun renderSticker(
             context: Context,
             prefs: SharedPreferences,
             strokes: List<Stroke>,
-            mimeType: String
+            mimeType: String,
+            canvasBgColor: Int? = null
         ): File? {
             val outlineEnabled = prefs.getBoolean("sticker_outline_enabled", true)
             val outlineWidth = if (outlineEnabled) 8f else 0f
             val outlineColor = prefs.getInt("sticker_outline_color", Color.WHITE)
+            val includeBg = prefs.getBoolean(PREF_SEND_WITH_BACKGROUND, false)
+            val bgColor = if (includeBg) {
+                canvasBgColor ?: prefs.getInt("canvas_color", Color.WHITE)
+            } else {
+                null
+            }
             return StickerRenderer.renderToFile(
                 strokes = strokes,
                 cacheDir = context.cacheDir,
                 mimeType = mimeType,
                 outlineWidthPx = outlineWidth,
-                outlineColor = outlineColor
+                outlineColor = outlineColor,
+                backgroundColor = bgColor
             )
         }
     }

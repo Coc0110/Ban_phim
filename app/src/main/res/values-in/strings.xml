@@ -34,14 +34,18 @@
     <string name="guide_step3_title">3. Gambar &amp; kirim stiker</string>
     <string name="guide_step3_desc">Gambar bebas, atur warna/ukuran atau penghapus, lalu ketuk Kirim. Jika aplikasi tidak mendukung stiker langsung, stiker disalin ke clipboard agar mudah ditempel. Atur gaya pena, grid, dan garis tepi di Pengaturan.</string>
     <string name="guide_step3_action">Buka Pengaturan</string>
+    <string name="guide_back_keyboard_hint">Untuk kembali ke papan ketik biasa kapan saja, ketuk ikon papan ketik di kiri bawah (atau tekan lama untuk memilih papan ketik lain).</string>
     <string name="guide_privacy_title">100% Offline &amp; Privat</string>
     <string name="guide_privacy_desc">Doodle Keyboard tidak meminta izin Internet, tanpa iklan, dan tidak mengumpulkan ketikan maupun gambar Anda.</string>
+    <string name="guide_privacy_link">Kebijakan Privasi</string>
 
     <string name="settings_title">Pengaturan</string>
     <string name="settings_pen_style_title">Gaya pena</string>
     <string name="settings_show_grid">Latar kotak-kotak</string>
     <string name="settings_sticker_outline">Garis tepi</string>
     <string name="settings_outline_color">Warna garis tepi</string>
+    <string name="settings_send_with_bg">Sertakan warna latar</string>
+    <string name="settings_transparent_tip">Catatan: Latar transparan hanya berfungsi di obrolan Messenger 1 lawan 1 (tidak berlaku untuk obrolan grup).</string>
     <string name="settings_preview_title">Pratinjau</string>
 
     <string name="toast_unsupported_field">Aplikasi ini tidak mendukung stiker langsung. Disalin ke clipboard.</string>

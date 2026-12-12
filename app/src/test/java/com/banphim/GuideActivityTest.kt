@@ -1,6 +1,7 @@
 package com.banphim
 
 import android.content.Context
+import android.content.Intent
 import android.graphics.Color
 import android.provider.Settings
 import android.view.inputmethod.InputMethodInfo
@@ -31,6 +32,7 @@ class GuideActivityTest {
         assertNotNull(activity.findViewById<TextView>(R.id.guideStep1Status))
         assertNotNull(activity.findViewById<Button>(R.id.btnGuideEnableKeyboard))
         assertNotNull(activity.findViewById<ImageView>(R.id.imgGuideSwitchKeyboard))
+        assertNotNull(activity.findViewById<ImageView>(R.id.imgGuideBackKeyboard))
         assertNotNull(activity.findViewById<Button>(R.id.btnGuideSwitchKeyboard))
         assertNotNull(activity.findViewById<Button>(R.id.btnGuideOpenSettings))
 
@@ -90,6 +92,15 @@ class GuideActivityTest {
         activity.findViewById<Button>(R.id.btnGuideOpenSettings).performClick()
         val intent = Shadows.shadowOf(activity).nextStartedActivity
         assertEquals(SettingsActivity::class.java.name, intent.component?.className)
+    }
+
+    @Test
+    fun `clicking privacy policy link opens privacy policy url`() {
+        val activity = Robolectric.buildActivity(GuideActivity::class.java).setup().get()
+        activity.findViewById<TextView>(R.id.btnGuidePrivacyPolicy).performClick()
+        val intent = Shadows.shadowOf(activity).nextStartedActivity
+        assertEquals(Intent.ACTION_VIEW, intent.action)
+        assertEquals("https://coc0110.github.io/Ban_phim/privacy-policy.html", intent.data.toString())
     }
 
     @Test

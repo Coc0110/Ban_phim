@@ -34,14 +34,18 @@
     <string name="guide_step3_title">3. Draw &amp; send stickers</string>
     <string name="guide_step3_desc">Sketch freely, adjust color, size, or eraser, then tap Send. If a chat app does not support direct stickers, the sticker is copied to your clipboard for quick pasting. Customize pen style, grid, and outline in Settings.</string>
     <string name="guide_step3_action">Open Settings</string>
+    <string name="guide_back_keyboard_hint">To return to your regular keyboard anytime, tap the keyboard icon at the bottom-left (or long-press it to pick another keyboard).</string>
     <string name="guide_privacy_title">100% Offline &amp; Private</string>
     <string name="guide_privacy_desc">Doodle Keyboard requests no Internet permission, shows no ads, and collects zero keystrokes or drawings.</string>
+    <string name="guide_privacy_link">Privacy Policy</string>
 
     <string name="settings_title">Settings</string>
     <string name="settings_pen_style_title">Pen style</string>
     <string name="settings_show_grid">Grid background</string>
     <string name="settings_sticker_outline">Outline</string>
     <string name="settings_outline_color">Outline color</string>
+    <string name="settings_send_with_bg">Include background color</string>
+    <string name="settings_transparent_tip">Note: Transparent background only works in 1-on-1 Messenger chats (not in group chats).</string>
     <string name="settings_preview_title">Preview</string>
 
     <string name="toast_unsupported_field">This app doesn\'t support direct stickers. Copied to clipboard.</string>

@@ -34,14 +34,18 @@
     <string name="guide_step3_title">3. 描いてステッカーを送る</string>
     <string name="guide_step3_desc">自由に描いて色・太さ・消しゴムを調整し、送信をタップします。直接貼り付け非対応のアプリではクリップボードにコピーされます。設定でペン種別・方眼・縁取りを変更できます。</string>
     <string name="guide_step3_action">設定を開く</string>
+    <string name="guide_back_keyboard_hint">いつでも通常のキーボードに戻るには、左下のキーボードアイコンをタップします（長押しで別のキーボードも選べます）。</string>
     <string name="guide_privacy_title">完全オフライン＆プライバシー保護</string>
     <string name="guide_privacy_desc">インターネット権限は不要で、広告もなく、入力内容やイラストを収集しません。</string>
+    <string name="guide_privacy_link">プライバシーポリシー</string>
 
     <string name="settings_title">設定</string>
     <string name="settings_pen_style_title">ペンの種類</string>
     <string name="settings_show_grid">方眼背景</string>
     <string name="settings_sticker_outline">縁取り</string>
     <string name="settings_outline_color">縁取りの色</string>
+    <string name="settings_send_with_bg">背景色を含めて送信</string>
+    <string name="settings_transparent_tip">注意：透過背景はMessengerの1対1チャットでのみ有効です（グループチャットには適用されません）。</string>
     <string name="settings_preview_title">プレビュー</string>
 
     <string name="toast_unsupported_field">このアプリは直接送信に非対応です。クリップボードにコピーしました。</string>

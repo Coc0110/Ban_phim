@@ -160,4 +160,20 @@ class StickerRendererTest {
         assertTrue(file.exists() && file.length() > 0L)
         dir.deleteRecursively()
     }
+
+    @Test
+    fun `renderBitmap fills backgroundColor when provided`() {
+        val stroke = Stroke(
+            path = Path().apply { moveTo(20f, 20f); lineTo(60f, 60f) },
+            color = Color.BLUE,
+            strokeWidth = 10f,
+            bounds = RectF(20f, 20f, 60f, 60f)
+        )
+
+        val bmpWithBg = StickerRenderer.renderBitmap(listOf(stroke), backgroundColor = Color.YELLOW)!!
+        assertEquals(Color.YELLOW, bmpWithBg.getPixel(0, 0))
+
+        val bmpTransparent = StickerRenderer.renderBitmap(listOf(stroke), backgroundColor = null)!!
+        assertEquals(Color.TRANSPARENT, bmpTransparent.getPixel(0, 0))
+    }
 }

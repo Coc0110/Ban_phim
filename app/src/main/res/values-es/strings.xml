@@ -34,14 +34,18 @@
     <string name="guide_step3_title">3. Dibuja y envía stickers</string>
     <string name="guide_step3_desc">Dibuja libremente, ajusta color, grosor o borrador y pulsa Enviar. Si una app no admite stickers directos, se copiará al portapapeles para pegarlo rápido. Personaliza el trazo, cuadrícula y borde en Ajustes.</string>
     <string name="guide_step3_action">Abrir Ajustes</string>
+    <string name="guide_back_keyboard_hint">Para volver a tu teclado habitual en cualquier momento, toca el icono del teclado abajo a la izquierda (o mantén pulsado para elegir otro teclado).</string>
     <string name="guide_privacy_title">100% Sin conexión y Privado</string>
     <string name="guide_privacy_desc">Doodle Keyboard no pide permiso de Internet, no muestra anuncios y no recopila tus trazos ni escritura.</string>
+    <string name="guide_privacy_link">Política de privacidad</string>
 
     <string name="settings_title">Ajustes</string>
     <string name="settings_pen_style_title">Estilo de lápiz</string>
     <string name="settings_show_grid">Fondo de cuadrícula</string>
     <string name="settings_sticker_outline">Contorno</string>
     <string name="settings_outline_color">Color del contorno</string>
+    <string name="settings_send_with_bg">Incluir color de fondo</string>
+    <string name="settings_transparent_tip">Nota: El fondo transparente solo funciona en chats individuales de Messenger (no en grupos).</string>
     <string name="settings_preview_title">Vista previa</string>
 
     <string name="toast_unsupported_field">Esta app no admite stickers directos. Copiado al portapapeles.</string>

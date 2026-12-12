@@ -34,14 +34,18 @@
     <string name="guide_step3_title">3. Gumuhit &amp; magpadala ng sticker</string>
     <string name="guide_step3_desc">Gumuhit nang malaya, ayusin ang kulay/laki o pambura, at pindutin ang Ipadala. Kung hindi sinusuportahan ng chat app ang direktang sticker, makokopya ito sa clipboard para madaling i-paste. I-customize ang panulat, grid, at outline sa Mga Setting.</string>
     <string name="guide_step3_action">Buksan ang Mga Setting</string>
+    <string name="guide_back_keyboard_hint">Upang bumalik sa iyong regular na keyboard anumang oras, i-tap ang icon ng keyboard sa ibabang-kaliwa (o pindutin nang matagal upang pumili ng ibang keyboard).</string>
     <string name="guide_privacy_title">100% Offline &amp; Pribado</string>
     <string name="guide_privacy_desc">Hindi humihingi ng Internet permission ang Doodle Keyboard, walang mga ad, at hindi nangongolekta ng anumang type o guhit.</string>
+    <string name="guide_privacy_link">Patakaran sa Privacy</string>
 
     <string name="settings_title">Mga Setting</string>
     <string name="settings_pen_style_title">Istilo ng panulat</string>
     <string name="settings_show_grid">Grid na background</string>
     <string name="settings_sticker_outline">Balangkas</string>
     <string name="settings_outline_color">Kulay ng balangkas</string>
+    <string name="settings_send_with_bg">Isama ang kulay ng background</string>
+    <string name="settings_transparent_tip">Paalala: Gumagana lang ang transparent na background sa 1-on-1 Messenger chat (hindi sa mga group chat).</string>
     <string name="settings_preview_title">Preview</string>
 
     <string name="toast_unsupported_field">Hindi sinusuportahan ng app na ito ang direktang sticker. Nakopya sa clipboard.</string>

@@ -107,7 +107,8 @@
                         android:layout_height="46dp"
                         android:layout_gravity="start|center_vertical"
                         android:layout_marginStart="6dp"
-                        android:background="@drawable/knob_circle_soft">
+                        android:background="@drawable/knob_circle_white"
+                        android:elevation="2dp">
 
                         <ImageView
                             android:layout_width="24dp"
@@ -115,7 +116,7 @@
                             android:layout_gravity="center"
                             android:contentDescription="@null"
                             android:src="@drawable/ic_help"
-                            android:tint="@color/text_primary" />
+                            android:tint="#6D28D9" />
                     </FrameLayout>
 
                     <TextView
@@ -128,7 +129,7 @@
                         android:paddingStart="38dp"
                         android:paddingEnd="15dp"
                         android:text="@string/btn_open_guide"
-                        android:textColor="@color/text_primary"
+                        android:textColor="#FFFFFF"
                         android:textSize="18sp" />
                 </FrameLayout>
             </LinearLayout>

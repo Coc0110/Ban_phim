@@ -34,14 +34,18 @@
     <string name="guide_step3_title">3. Desenhe e envie figurinhas</string>
     <string name="guide_step3_desc">Desenhe livremente, ajuste cor, espessura ou borracha e toque em Enviar. Se o app não aceitar envio direto, a figurinha vai para a área de transferência para colar rápido. Personalize o traço, grade e contorno em Ajustes.</string>
     <string name="guide_step3_action">Abrir Ajustes</string>
+    <string name="guide_back_keyboard_hint">Para voltar ao seu teclado normal a qualquer momento, toque no ícone de teclado no canto inferior esquerdo (ou mantenha pressionado para escolher outro teclado).</string>
     <string name="guide_privacy_title">100% Offline e Privado</string>
     <string name="guide_privacy_desc">O Doodle Keyboard não pede permissão de Internet, não exibe anúncios e não coleta dados nem desenhos.</string>
+    <string name="guide_privacy_link">Política de Privacidade</string>
 
     <string name="settings_title">Ajustes</string>
     <string name="settings_pen_style_title">Estilo da caneta</string>
     <string name="settings_show_grid">Fundo quadriculado</string>
     <string name="settings_sticker_outline">Contorno</string>
     <string name="settings_outline_color">Cor do contorno</string>
+    <string name="settings_send_with_bg">Incluir cor de fundo</string>
+    <string name="settings_transparent_tip">Aviso: O fundo transparente funciona apenas em conversas individuais no Messenger (não em grupos).</string>
     <string name="settings_preview_title">Pré-visualização</string>
 
     <string name="toast_unsupported_field">Este app não aceita figurinhas diretas. Copiado para a área de transferência.</string>

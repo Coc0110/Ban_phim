@@ -34,14 +34,18 @@
     <string name="guide_step3_title">3. Lukis &amp; hantar pelekat</string>
     <string name="guide_step3_desc">Lukis bebas, laras warna/saiz atau pemadam, kemudian tekan Hantar. Jika aplikasi tidak menyokong pelekat terus, ia akan disalin ke papan keratan untuk ditampal. Sesuaikan gaya pen, grid, dan bingkai dalam Tetapan.</string>
     <string name="guide_step3_action">Buka Tetapan</string>
+    <string name="guide_back_keyboard_hint">Untuk kembali ke papan kekunci biasa pada bila-bila masa, ketik ikon papan kekunci di bahagian kiri bawah (atau tekan lama untuk memilih papan kekunci lain).</string>
     <string name="guide_privacy_title">100% Luar Talian &amp; Peribadi</string>
     <string name="guide_privacy_desc">Doodle Keyboard tidak meminta kebenaran Internet, tiada iklan, dan tidak mengumpul teks atau lukisan anda.</string>
+    <string name="guide_privacy_link">Dasar Privasi</string>
 
     <string name="settings_title">Tetapan</string>
     <string name="settings_pen_style_title">Gaya pen</string>
     <string name="settings_show_grid">Latar grid</string>
     <string name="settings_sticker_outline">Bingkai luar</string>
     <string name="settings_outline_color">Warna bingkai</string>
+    <string name="settings_send_with_bg">Sertakan warna latar</string>
+    <string name="settings_transparent_tip">Nota: Latar lutsinar hanya berfungsi dalam sembang Messenger 1-dengan-1 (bukan dalam sembang kumpulan).</string>
     <string name="settings_preview_title">Pratonton</string>
 
     <string name="toast_unsupported_field">Aplikasi ini tidak menyokong pelekat terus. Disalin ke papan keratan.</string>

@@ -34,14 +34,18 @@
     <string name="guide_step3_title">3. 手绘并发送贴纸</string>
     <string name="guide_step3_desc">自由绘制，调整颜色、粗细或橡皮擦后点击发送。若聊天应用不支持直发图片，贴纸会复制到剪贴板方便粘贴。可在设置中调整笔触、网格与描边。</string>
     <string name="guide_step3_action">打开设置</string>
+    <string name="guide_back_keyboard_hint">要随时返回常用键盘，请点击左下角的键盘图标（或长按以选择其他键盘）。</string>
     <string name="guide_privacy_title">100% 离线与隐私安全</string>
     <string name="guide_privacy_desc">不申请网络权限、无广告，也不会收集您的任何输入或画作。</string>
+    <string name="guide_privacy_link">隐私政策</string>
 
     <string name="settings_title">设置</string>
     <string name="settings_pen_style_title">笔触样式</string>
     <string name="settings_show_grid">网格背景</string>
     <string name="settings_sticker_outline">贴纸描边</string>
     <string name="settings_outline_color">描边颜色</string>
+    <string name="settings_send_with_bg">发送时包含背景色</string>
+    <string name="settings_transparent_tip">提示：仅在 Messenger 单聊中支持透明背景（群聊不支持）。</string>
     <string name="settings_preview_title">预览</string>
 
     <string name="toast_unsupported_field">此应用不支持直接发送贴纸，已复制到剪贴板。</string>

@@ -4,9 +4,11 @@ import android.content.ClipData
 import android.content.ClipboardManager
 import android.content.Context
 import android.inputmethodservice.InputMethodService
+import android.os.Build
 import android.util.Log
 import android.view.View
 import android.view.inputmethod.EditorInfo
+import android.view.inputmethod.InputMethodManager
 import android.widget.Toast
 import androidx.core.content.FileProvider
 import androidx.core.view.ViewCompat
@@ -35,7 +37,12 @@ class DrawingKeyboardService : InputMethodService() {
         }
 
         val prefs = getSharedPreferences("banphim_prefs", Context.MODE_PRIVATE)
-        panel = KeyboardPanelController(root, prefs) { sendSticker() }
+        panel = KeyboardPanelController(
+            root = root,
+            prefs = prefs,
+            onSwitchKeyboard = { switchBackToPreviousKeyboard() },
+            onSwitchKeyboardLongPress = { showKeyboardPicker() }
+        ) { sendSticker() }
         return root
     }
 
@@ -55,7 +62,9 @@ class DrawingKeyboardService : InputMethodService() {
 
         val mimeType = StickerCommitter.preferredMimeType(currentInputEditorInfo)
         val renderMime = mimeType ?: StickerCommitter.MIME_WEBP
-        val file = KeyboardPanelController.renderSticker(this, prefs, strokes, renderMime) ?: return
+        val file = KeyboardPanelController.renderSticker(
+            this, prefs, strokes, renderMime, drawingView.getCanvasColor()
+        ) ?: return
         val authority = "${BuildConfig.APPLICATION_ID}.fileprovider"
         val contentUri = runCatching {
             FileProvider.getUriForFile(applicationContext, authority, file)
@@ -81,5 +90,21 @@ class DrawingKeyboardService : InputMethodService() {
             }
             Toast.makeText(this, R.string.toast_unsupported_field, Toast.LENGTH_SHORT).show()
         }
+    }
+
+    private fun switchBackToPreviousKeyboard() {
+        val switched = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
+            runCatching { switchToPreviousInputMethod() }.getOrDefault(false)
+        } else {
+            false
+        }
+        if (!switched) {
+            showKeyboardPicker()
+        }
+    }
+
+    private fun showKeyboardPicker() {
+        val imm = getSystemService(Context.INPUT_METHOD_SERVICE) as? InputMethodManager
+        imm?.showInputMethodPicker()
     }
 }
